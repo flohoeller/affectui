@@ -95,6 +95,10 @@ export function ThinkingLoader({
   const box = useRef<HTMLSpanElement>(null);
   const current = useRef<HTMLSpanElement>(null);
   const measured = useRef(false);
+  // Finished from its first render (a "Thought for 12s" line in a chat's history): it never glides, so CSS sizes it and
+  // nothing is measured or observed – hundreds of them in a long thread cost no layout. Any change of label leaves this.
+  const doneAtMount = useRef(done);
+  const still = doneAtMount.current && done && shown.key === 0;
   // Width of the label, capped by the room next to the spinner – a label that doesn't fit ends in "…"
   const fit = useRef(() => {});
   fit.current = () => {
@@ -122,7 +126,7 @@ export function ThinkingLoader({
   };
   useLayoutEffect(() => {
     const b = box.current;
-    if (!b) return;
+    if (!b || still) return;
     if (!measured.current) b.style.transition = "none";
     fit.current();
     if (!measured.current) {
@@ -130,15 +134,15 @@ export function ThinkingLoader({
       b.style.transition = "";
       measured.current = true;
     }
-  }, [shown.key]);
+  }, [shown.key, still]);
   // A container that narrows or widens gets the label fitted again
   useEffect(() => {
     const parent = root.current?.parentElement;
-    if (!parent || typeof ResizeObserver === "undefined") return;
+    if (still || !parent || typeof ResizeObserver === "undefined") return;
     const ro = new ResizeObserver(() => fit.current());
     ro.observe(parent);
     return () => ro.disconnect();
-  }, []);
+  }, [still]);
 
   return (
     <span
@@ -147,6 +151,7 @@ export function ThinkingLoader({
       data-size={size}
       data-variant={variant}
       data-done={done || undefined}
+      data-still={still || undefined}
       role="status"
       aria-live="polite"
     >
@@ -309,6 +314,18 @@ const css = /* css */ `
   left: 0;
   line-height: 1.3em;
   white-space: nowrap;
+}
+/* Finished from the start: the label sits in the flow and CSS cuts it with "…" – no measuring */
+.ui-tl[data-still] .ui-tl__text {
+  width: auto;
+  transition: none;
+}
+.ui-tl[data-still] .ui-tl__label {
+  position: static;
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .ui-tl[data-cut] .ui-tl__label {
   max-width: 100%;

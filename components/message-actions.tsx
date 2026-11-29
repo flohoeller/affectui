@@ -163,6 +163,32 @@ export function MessageActions({
 }: MessageActionsProps) {
   const uid = useId();
   const actions = cleanActions(actionsProp);
+
+  /* ----- Quiet: the message wrapper ([data-ui-message]) lights the bar up ----- */
+  // Read from the wrapper's own pointer and focus events and set on this bar only. A CSS :hover on the wrapper would
+  // restyle the whole message (a long agent turn) each time the pointer crosses it while scrolling a chat.
+  const rootRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = rootRef.current;
+    const message = quiet ? el?.closest<HTMLElement>("[data-ui-message]") : null;
+    if (!el || !message) return;
+    let pointer = false;
+    const sync = () => el.toggleAttribute("data-hot", pointer || message.contains(document.activeElement));
+    const enter = () => ((pointer = true), sync());
+    const leave = () => ((pointer = false), sync());
+    const focus = () => requestAnimationFrame(sync);
+    message.addEventListener("pointerenter", enter);
+    message.addEventListener("pointerleave", leave);
+    message.addEventListener("focusin", focus);
+    message.addEventListener("focusout", focus);
+    return () => {
+      message.removeEventListener("pointerenter", enter);
+      message.removeEventListener("pointerleave", leave);
+      message.removeEventListener("focusin", focus);
+      message.removeEventListener("focusout", focus);
+      el.removeAttribute("data-hot");
+    };
+  }, [quiet]);
   const count = Math.max(1, whole(typeof versions === "number" ? versions : Array.isArray(versions) ? versions.length : 1, 1));
 
   /* ----- Versions ----- */
@@ -457,6 +483,7 @@ export function MessageActions({
 
   return (
     <div
+      ref={rootRef}
       className={["ui-ma", className].filter(Boolean).join(" ")}
       data-quiet={quiet ? "" : undefined}
       data-active={active ? "" : undefined}
@@ -589,7 +616,7 @@ const css = /* css */ `
 .ui-ma[data-quiet]:hover .ui-ma__bar,
 .ui-ma[data-quiet]:focus-within .ui-ma__bar,
 .ui-ma[data-quiet][data-active] .ui-ma__bar,
-:where([data-ui-message]:hover, [data-ui-message]:focus-within) .ui-ma[data-quiet] .ui-ma__bar { opacity: 1; }
+.ui-ma[data-quiet][data-hot] .ui-ma__bar { opacity: 1; }
 
 .ui-ma__item { position: relative; display: inline-flex; flex: none; }
 .ui-ma__btn { display: grid; place-items: center; width: 30px; height: 30px; border-radius: calc(var(--aui-radius-sm, 7px) + 1px); color: var(--ui-ma-muted); transition: background-color 160ms ease, color 160ms ease; }
@@ -651,7 +678,7 @@ const css = /* css */ `
 
 /* ----- Swapping text ----- */
 .ui-ma__swap { display: inline-grid; min-width: 0; }
-.ui-ma__swap-item { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; animation: ui-ma-in 300ms ease both; }
+.ui-ma__swap-item { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; animation: ui-ma-in 300ms ease backwards; }
 .ui-ma__swap-item[data-out] { animation: ui-ma-out 220ms ease both; }
 
 /* ----- Feedback row: unfolds below the bar ----- */
@@ -681,7 +708,7 @@ const css = /* css */ `
 .ui-ma-text { overflow: hidden; transition: height 360ms var(--ui-ma-ease, cubic-bezier(0.32, 0.72, 0.24, 1)); }
 .ui-ma-text__swap { display: grid; }
 .ui-ma-text__inner { min-width: 0; overflow-wrap: anywhere; }
-.ui-ma-text__swap > .ui-ma__swap-item { display: block; animation: ui-ma-text-in 420ms ease both; }
+.ui-ma-text__swap > .ui-ma__swap-item { display: block; animation: ui-ma-text-in 420ms ease backwards; }
 .ui-ma-text__swap > .ui-ma__swap-item[data-out] { animation: ui-ma-out 260ms ease both; }
 
 @keyframes ui-ma-in { from { opacity: 0; filter: blur(2px); } }

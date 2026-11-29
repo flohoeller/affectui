@@ -171,6 +171,32 @@ export function MessageActions({
 }: MessageActionsProps) {
   const uid = useId();
   const actions = cleanActions(actionsProp);
+
+  /* ----- Quiet: the message wrapper ([data-ui-message]) lights the bar up ----- */
+  // Read from the wrapper's own pointer and focus events and set on this bar only. A CSS :hover on the wrapper would
+  // restyle the whole message (a long agent turn) each time the pointer crosses it while scrolling a chat.
+  const rootRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = rootRef.current;
+    const message = quiet ? el?.closest<HTMLElement>("[data-ui-message]") : null;
+    if (!el || !message) return;
+    let pointer = false;
+    const sync = () => el.toggleAttribute("data-hot", pointer || message.contains(document.activeElement));
+    const enter = () => ((pointer = true), sync());
+    const leave = () => ((pointer = false), sync());
+    const focus = () => requestAnimationFrame(sync);
+    message.addEventListener("pointerenter", enter);
+    message.addEventListener("pointerleave", leave);
+    message.addEventListener("focusin", focus);
+    message.addEventListener("focusout", focus);
+    return () => {
+      message.removeEventListener("pointerenter", enter);
+      message.removeEventListener("pointerleave", leave);
+      message.removeEventListener("focusin", focus);
+      message.removeEventListener("focusout", focus);
+      el.removeAttribute("data-hot");
+    };
+  }, [quiet]);
   const count = Math.max(1, whole(typeof versions === "number" ? versions : Array.isArray(versions) ? versions.length : 1, 1));
 
   /* ----- Versions ----- */
@@ -465,6 +491,7 @@ export function MessageActions({
 
   return (
     <div
+      ref={rootRef}
       className={["ui-mac", className].filter(Boolean).join(" ")}
       data-quiet={quiet ? "" : undefined}
       data-active={active ? "" : undefined}
@@ -605,7 +632,7 @@ const css = /* css */ `
 .ui-mac[data-quiet]:hover .ui-mac__bar,
 .ui-mac[data-quiet]:focus-within .ui-mac__bar,
 .ui-mac[data-quiet][data-active] .ui-mac__bar,
-:where([data-ui-message]:hover, [data-ui-message]:focus-within) .ui-mac[data-quiet] .ui-mac__bar { opacity: 1; }
+.ui-mac[data-quiet][data-hot] .ui-mac__bar { opacity: 1; }
 
 /* Ghost icon buttons; pressed takes the selected-tab look */
 .ui-mac__item { position: relative; display: inline-flex; flex: none; }
@@ -667,7 +694,7 @@ const css = /* css */ `
 
 /* ----- Swapping text ----- */
 .ui-mac__swap { display: inline-grid; min-width: 0; }
-.ui-mac__swap-item { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; animation: ui-mac-in 300ms ease both; }
+.ui-mac__swap-item { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; animation: ui-mac-in 300ms ease backwards; }
 .ui-mac__swap-item[data-out] { animation: ui-mac-out 220ms ease both; }
 
 /* ----- Feedback row: unfolds below the bar, no card of its own – it sits in the card the bar sits in ----- */
@@ -699,7 +726,7 @@ const css = /* css */ `
 .ui-mac-text { overflow: hidden; transition: height 360ms var(--ui-mac-ease, var(--aui-ease, cubic-bezier(0.22, 1, 0.36, 1))); }
 .ui-mac-text__swap { display: grid; }
 .ui-mac-text__inner { min-width: 0; overflow-wrap: anywhere; }
-.ui-mac-text__swap > .ui-mac__swap-item { display: block; animation: ui-mac-text-in 420ms ease both; }
+.ui-mac-text__swap > .ui-mac__swap-item { display: block; animation: ui-mac-text-in 420ms ease backwards; }
 .ui-mac-text__swap > .ui-mac__swap-item[data-out] { animation: ui-mac-out 260ms ease both; }
 
 @keyframes ui-mac-in { from { opacity: 0; filter: blur(2px); } }

@@ -658,7 +658,7 @@ const css = /* css */ `
   line-height: 16px;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-  animation: ui-tclc-in 360ms var(--ui-tclc-ease) both;
+  animation: ui-tclc-in 360ms var(--ui-tclc-ease) backwards;
 }
 .ui-tclc[data-status="error"] .ui-tclc__status { color: var(--ui-tclc-red); font-weight: 500; }
 .ui-tclc__status > svg { width: 14px; height: 14px; flex: none; fill: none; stroke-linecap: round; stroke-linejoin: round; }
@@ -893,7 +893,7 @@ const css = /* css */ `
   gap: 6px;
   min-width: 0;
   white-space: nowrap;
-  animation: ui-tclc-in 360ms var(--ui-tclc-ease) both;
+  animation: ui-tclc-in 360ms var(--ui-tclc-ease) backwards;
 }
 .ui-tclc-group__label {
   position: relative;
