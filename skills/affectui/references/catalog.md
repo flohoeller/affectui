@@ -220,6 +220,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | --- | --- | --- | --- |
 | Agent / Activity | `agent-activity` | Pro | What your agent did – every step as a sentence with its app's logo, who let it, grouped by day, and Undo while it can still be taken back |
 | Agent / Agents | `agents` | Pro | Your team of agents in one place – calm cards with each agent's pixel mark, role and status; one opens on the right with its runs, and New agent draws the mark as you type |
+| Agent / Executions | `agent-executions` | Pro | Every run of a team of agents as one waterfall on a shared timeline, with a side panel to approve, retry or follow each run |
 | Agent / Inbox | `inbox` | Pro | What your orchestrator needs from you, one question at a time – pick an option, a variant or approve, send it in a keystroke and the next one glides in |
 | Agent / Inbox Board | `agent-inbox-board` | Pro | Every background task your agents work on, as a board – Needs you, Running, Done – with cards that open on the right to approve, retry or open |
 | Agent / Memory | `agent-memory` | Pro | What your agent knows about you and your work – grouped by where it applies, with where each came from and was used; what it picks up on its own waits for your OK |
