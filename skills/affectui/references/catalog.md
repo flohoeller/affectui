@@ -244,6 +244,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | AI Chat / Run | `agent-run` | Pro | One autonomous agent run: the plan ticking through its steps, the tool calls, an approval it waits on and the draft it wrote |
 | AI Chat / Spend Planner | `ai-chat-spend` | Pro | A chat about what AI costs you – spend by provider and model, the weekly trend and a plan to play with: move three levers and the savings and the forecast follow |
 | AI Chat / Start | `assistant-home` | Pro | AI assistant start page: greeting, prompt box with tools, connected apps and suggestions |
+| AI Chat / Workflow Builder | `ai-chat-workflow` | Pro | A chat that builds your automation on a canvas beside it – it tests each step with sample rows, fixes what breaks and asks before it touches real data |
 | AI Search / Prompt Explorer | `prompt-explorer` | Pro | What people ask AI assistants – type a prompt on a soft gradient hero and see related searches with their volume, analyse them, and browse popular and trending keywords |
 | AI Search / Regions | `brand-regions` | Pro | Where a brand shows up in AI answers, country by country – a world map shaded by visibility, share of voice or sentiment, with the regions ranked beside it |
 | Analytics | `analytics` | Pro | Revenue dashboard: key figures, revenue by channel, breakdown, top products and weekly trends |
