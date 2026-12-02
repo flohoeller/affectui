@@ -43,6 +43,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Approval Gates | `approval-gates` | Pro | The approval requests of an agent run as a stack of cards – the one to decide now on top with the diff or arguments, approve, reject or change it, then the next rises |
 | Autonomy Dial | `autonomy-dial` | Pro | How much an agent may do on its own – a three-stop dial, and its real actions gliding between “Runs on its own” and “Asks you first”, with a lock for what always asks |
 | Away Summary | `away-summary` | Pro | The “While you were away” card for a chat thread – how long you were gone, what needs you, what failed and what's done, with one action per row |
+| Case Model | `case-model` | Pro | An open case worked by agents and people as a CMMN case plan – stages, tasks that start once their entry criterion holds, optional tasks someone has to plan, milestones |
 | Collaboration Stream | `collaboration-stream` | Pro | What agents actually say to each other – a quiet chat showing who each message is from and for, handoffs and questions for you tagged, files as chips and a composer with @ |
 | Commit Trail | `commit-trail` | Pro | One line per commit on a blue trail – message, a colored tag for the kind of change and how long ago, open for who wrote it, and merges that fold the commits they brought in |
 | Conflict Radar | `conflict-radar` | Pro | Agents on their own branches at once, and where they collide – a row per file, a column per agent, each one's way in a sentence to pick from, and Merge once all are settled |
