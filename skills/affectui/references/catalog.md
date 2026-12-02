@@ -383,18 +383,21 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 
 ## Motion
 
+### Backgrounds
+
+| Item | Slug | | What it is |
+| --- | --- | --- | --- |
+| Apricot Gradient | `apricot-gradient` | Pro | A warm, glowing backdrop of folded colour drawn live in WebGL that keeps its colour evenly spread, with its own dark-mode version |
+| Gradient Floor | `gradient-floor` | Pro | A blurred colour gradient that glows up from the bottom edge – two layers that drift and morph |
+| Grid Background | `grid-background` | Free | A fine line grid that drifts slowly behind your content and fades out towards the edges |
+| Iris Gradient | `iris-gradient` | Pro | A soft, dreamy backdrop of folded colour drawn live in WebGL that keeps its colour evenly spread, with its own dark-mode version |
+| Lagoon Gradient | `lagoon-gradient` | Pro | A calm, watery backdrop of folded colour drawn live in WebGL that keeps its colour evenly spread, with its own dark-mode version |
+
 ### Transitions
 
 | Item | Slug | | What it is |
 | --- | --- | --- | --- |
 | Blur Crossfade | `blur-crossfade` | Pro | Swaps content with a soft blur while the box glides smoothly to the size of what comes next |
-
-### Backgrounds
-
-| Item | Slug | | What it is |
-| --- | --- | --- | --- |
-| Gradient Floor | `gradient-floor` | Pro | A blurred colour gradient that glows up from the bottom edge – two layers that drift and morph |
-| Grid Background | `grid-background` | Free | A fine line grid that drifts slowly behind your content and fades out towards the edges |
 
 ### Text
 
