@@ -86,6 +86,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Running Now | `running-now` | Pro | A live status of background agent tasks for a header or sidebar – one quiet pill that opens into the tasks with their steps, Pause and Resume, and Open on the ones waiting for you |
 | Scheduled Runs | `scheduled-runs` | Pro | Agent tasks sorted into a week of sessions – each session has a usage limit, small tasks fill the gaps and big ones are split across sessions |
 | Source Map | `source-map` | Pro | What a model pulled out of a document, with a line from every typed field to the words it came from – and "Not in input" where it would otherwise have to guess |
+| Threat Model | `threat-model` | Pro | Where an agent's data goes, as a data-flow diagram with trust boundaries – every flow says what it carries, and personal data leaving unredacted turns red with its fix |
 | Token Budget | `token-budget` | Pro | How many tokens an agent's runs take against a limit – the average per run large, every run as a bar in its model's color, the part above the limit in pink |
 | Token Flow | `token-flow` | Pro | Where an agent's tokens and cost go, as a Sankey diagram of cards – system prompt, tool results and memory flow into the models and on into answered, retried or cancelled |
 | Tool Access Map | `tool-access-map` | Pro | An agent in the middle with every tool it can reach around it – which ones it used, which failed and which it calls right now; open a tool for its calls and replay one on its own |
