@@ -85,6 +85,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Rerank List | `rerank-list` | Pro | What a search found for a question and what a reranker kept – each chunk with its similarity and relevance, and a line that cuts off what goes into the prompt |
 | Response Stream | `response-stream` | Pro | One agent answer through every state – words streaming in, stopped and continued from the exact word, failed and retried from there, done – with steer and queued messages |
 | Review Center | `review-center` | Pro | A focused workspace for what your agents want to do – the queue sorted by risk, one item at a time with the shaky spans marked, and Approve, Edit, Reject and Skip on single keys |
+| Rewind Branches | `rewind-branches` | Pro | An agent run with checkpoints, drawn like a git graph – rewind to one and the run forks into a new attempt while the old future stays as a gray dashed line |
 | Root Cause Tree | `root-cause-tree` | Pro | How an agent finds out why a run failed, as a fault tree – it checks one hypothesis after another, rules some out, confirms the cause, and the way up to the failure lights up |
 | Run Controls | `run-controls` | Pro | Every control a running agent needs, in one composer – stop it, resume from the word it stopped at, retry, steer it mid-answer or queue what's next, with Chat or Act |
 | Run Transit | `run-transit` | Pro | An agent carrying a job from one place to another like a flight on its way – where it comes from, where it goes, the time left and a bar its pixel mark rides on |
