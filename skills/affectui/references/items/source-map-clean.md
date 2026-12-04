@@ -50,14 +50,20 @@ export function Extraction() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | docs | `SourceDoc[]` |  | { id, title, text, fields, source?, meta? } – shown one after another |
-| docs[].fields | `SourceField[]` |  | { id, label, type, value?, quote? } – a quote that isn't in the text, or none, shows Not in input |
+| docs[].fields | `SourceField[]` |  | { id, label, type, value?, quote?, from?, flag? } – a quote that isn't in the text, or none, shows Not in input – unless from says where the agent looked it up |
+| docs[].fields[].from | `FieldOrigin` |  | { source, logo?, call?, record? } – the system the agent looked the value up in, the call it made and what came back |
+| docs[].fields[].flag | `{ fixed? }` |  | Marked wrong by a person – the value is struck through, the right one shows beside it |
 | model | `{ id, name, subtitle? }` |  | The model that reads them – its pixel mark comes from id |
 | autoPlay | `boolean` |  | Fills the fields and moves on to the next document by itself – on by default; reduced motion shows them all |
+| selected | `string \| null` |  | The field picked – it stays lit, and the document stays |
+| onSelect | `(field, doc) => void` |  | A click on a field – makes the fields buttons you can pick |
+| onFill | `(count, doc) => void` |  | Each time a field fills – how many are there now, so a panel beside it can follow along |
 | className | `string` |  | An extra class on the root |
 
 ### Accessibility
 
-- Each field is a button named with its key and value – "due_date: 2026-12-15" – or "not in input"
+- Each field is a button named with its key, its value and where it came from – "due_date: 2026-12-15, from the input", "account_id: ACME-0042, looked up in CRM" – or "not in input"
+- With onSelect the fields are pressed buttons – the picked one says so
 - Focusing a field lights its words and its line like pointing at it, and a long text scrolls them into view
 - A long document's text is a scroll area of its own you can reach with Tab
 - Pause stops the loop; paused, Previous and Next step through the documents
@@ -81,11 +87,11 @@ export function Extraction() {
 ### Notes for AI
 
 - Give every field the exact words it came from as quote – the line and the mark depend on finding them in the text
-- Leave quote out when the value isn't in the text; don't fill value with a guess
+- Leave quote out when the value isn't in the text; don't fill value with a guess – if the agent fetched it from another system, say where with from
 - Keep fields in reading order where you can, so the lines cross less
 
 ### Requirements
 
 - React 19
 
-Related: decision-loop, agent-router, decision-table
+Related: extraction-review, decision-loop, agent-router, decision-table
