@@ -78,6 +78,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Permission Request | `permission-request` | Pro | An agent asks for one specific right – who, why and exactly what will happen – and you allow it once, for an hour or always; then it folds into one line with Revoke |
 | Petri Net | `petri-net` | Pro | Agents working in parallel and waiting on each other, as a Petri net – tokens in places, steps that fire only when every input is ready, a person's step waiting for approval |
 | Plan vs Actual | `plan-vs-actual` | Pro | An agent's plan against what really happens – every step's bar grows over its dashed planned ghost, overruns turn amber, and the expected finish moves away from the planned one |
+| Prompt History | `prompt-history` | Pro | A chat's prompts on a rail like git – edit any of them and a new version branches out right there, while the one you left fades back but stays |
 | Rate Limit Planner | `rate-limit-planner` | Pro | Plan when your agents run so they stay under the API's rate limit – the day's load as a line chart, one row per run to drag; Spread out lowers the peak, overflow hatched red |
 | Reasoning Summary | `reasoning-summary` | Pro | How an agent spent its time on one answer, in one small card – a bar with a segment per step, the time per kind, the models that took part and the sources it searched |
 | Repo Map | `repo-map` | Pro | A codebase as a treemap with coding agents working on it – every file a tile as large as its lines, each agent hopping from file to file and coloring what it edits |
