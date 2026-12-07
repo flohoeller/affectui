@@ -9,6 +9,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 
 | Item | Slug | | What it is |
 | --- | --- | --- | --- |
+| Agent Activity Log | `agent-activity-log` | Pro | Everything an agent did on a run as a log you read like a story – sub-agents branch off on their own lanes and merge back in, questions wait right in the log |
 | Agent Board | `agent-board` | Pro | Every agent you run, the projects they work on and what comes out of it on one board – a line for who worked where, and sign-offs waiting for you in red |
 | Agent Branches | `agent-branches` | Pro | One agent run that forks into sub-agents and joins back, drawn like a git graph – lanes curve out in their own colour, work runs in parallel, the lead waits at the join |
 | Agent Checkpoints | `agent-checkpoints` | Pro | An agent's run as a line of checkpoints, like git for agents – rewind to any of them and a new attempt branches out of it, while the one it left fades back but stays |
