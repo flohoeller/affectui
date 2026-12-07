@@ -55,6 +55,7 @@ export function Run() {
 | startAt | `number` |  | Where it opens – halfway into the first fork by default, so the lanes are full from the start |
 | contextLimit | `number` |  | Every agent's context window in tokens – 200k by default |
 | speed | `number` |  | How much faster than real time it plays – 4 by default |
+| onTime | `(seconds: number) => void` |  | Where the run is, as the clock moves – to follow along elsewhere on the page, like a list of its steps |
 | autoPlay | `boolean` |  | Plays the run again and again, the window sliding with it – on by default; reduced motion keeps it still |
 | className | `string` |  | An extra class on the root |
 

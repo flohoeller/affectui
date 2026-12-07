@@ -235,6 +235,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent / Guardrails | `agent-guardrails` | Pro | The rules a team of agents has to keep, with every catch landing live in a one-minute lane and the ones that need you approved right from the side panel |
 | Agent / Inbox | `inbox` | Pro | What your orchestrator needs from you, one question at a time – pick an option, a variant or approve, send it in a keystroke and the next one glides in |
 | Agent / Inbox Board | `agent-inbox-board` | Pro | Every background task your agents work on, as a board – Needs you, Running, Done – with cards that open on the right to approve, retry or open |
+| Agent / Investigation | `agent-investigation` | Pro | A team of agents looking into an incident – the run as branches that fork and join, every step to open, and what they found with the fix to approve |
 | Agent / Memory | `agent-memory` | Pro | What your agent knows about you and your work – grouped by where it applies, with where each came from and was used; what it picks up on its own waits for your OK |
 | Agent / Model Usage | `agent-analytics` | Pro | How a project's agents use AI models – runs, success rate and tokens in one strip, tokens by model as a line per model, and every model as a row with its share, cost and last run |
 | Agent / Orchestration | `agent-orchestration` | Pro | A live multi-agent run as a tree on a canvas – watch work flow to the running agents, follow every call in the trace below and open an agent for its tasks, context and cost |
