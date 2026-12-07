@@ -138,6 +138,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Scroll Area | `scroll-area` | Free | A box that scrolls the browser's own way with a slim scrollbar of its own – it shows on hover and while scrolling, with a draggable thumb, both directions and soft fades |
 | Separator | `separator` | Free | A thin line between groups – across or upright between tools, an optional word in its middle like "or" or "Earlier", decorative or a real separator for screen readers |
 | Stat Card | `stat-card` | Pro | One number with its label, how it changed – green or red, lower can be better – and room for a chart below or beside it; numbers roll, the card can be a link |
+| Token Forecast | `token-forecast` | Pro | What your agents used week by week and where it's heading – soft bands for the likely range, the line turning pink once a model joined, and a striped forecast |
 | Tree View | `tree-view` | Free | A nested list of folders and files or any hierarchy – branches that open with a chevron, indent guides, one selected row, and arrow keys and type-ahead as in a WAI-ARIA tree |
 | Trend Chart | `trend-chart` | Pro | The chart on its own for any card or layout – line, area, bars or a sparkline from the same data, with a tooltip and this period against the last |
 | Usage Meter | `usage-meter` | Pro | Plan usage and AI credits – a stacked credits meter by category, daily sparkline, limits and a button that speaks up near the limit |
