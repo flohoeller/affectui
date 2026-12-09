@@ -13,6 +13,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Board | `agent-board` | Pro | Every agent you run, the projects they work on and what comes out of it on one board – a line for who worked where, and sign-offs waiting for you in red |
 | Agent Branches | `agent-branches` | Pro | One agent run that forks into sub-agents and joins back, drawn like a git graph – lanes curve out in their own colour, work runs in parallel, the lead waits at the join |
 | Agent Checkpoints | `agent-checkpoints` | Pro | An agent's run as a line of checkpoints, like git for agents – rewind to any of them and a new attempt branches out of it, while the one it left fades back but stays |
+| Agent Consensus | `agent-consensus` | Pro | Several agents answer the same question and you see where they agree – their lines swing over as they change their minds, and whoever still disagrees says why |
 | Agent Crew | `agent-crew` | Pro | A lead and its sub-agents as one live tree of cards – each card shows what the agent does right now, its context and tools, with handoffs running along the connectors |
 | Agent Cursors | `agent-cursors` | Pro | Agents working in a document like teammates in a multiplayer editor – live pointers with names, suggestions typed letter by letter and comments beside the page |
 | Agent Finder | `agent-finder` | Pro | A multi-agent run as a macOS Finder window – every agent a folder, every tool call a document, with Quick Look for what was sent and what came back |
