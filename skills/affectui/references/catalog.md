@@ -33,6 +33,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Plan | `agent-plan` | Pro | An agent's step-by-step plan to review before it runs – rename, drag to reorder, remove or add steps, then watch each one run with live timers and retry from a failed step |
 | Agent Queue | `agent-queue` | Pro | The work waiting for your agents, and how fast it moves – jobs glide into worker slots and land in Done or Failed, while a depth chart shows the backlog build up and drain |
 | Agent Recap | `agent-recap` | Pro | What the agents did while you were away – the night as a small chart with a peak per event, then a board of what needs you, what failed and what's done, acted on right on the card |
+| Agent Roadmap | `agent-roadmap` | Pro | What your agents work on over the coming weeks and months, as lanes on a calendar – progress in each bar and how much later work will land than planned |
 | Agent Router | `agent-router` | Pro | A router agent sorting incoming requests to the agents that handle them – a light runs to the chosen agent with a confidence, and unsure requests go to a person |
 | Agent Sequence | `agent-sequence` | Pro | One agent run as a sequence diagram – a lifeline for you, every agent and every tool, with calls solid, replies dashed and parallel or retried messages in frames |
 | Agent State Machine | `agent-state-machine` | Pro | One agent as a state diagram – every state a card, every transition a line with a count of how often the run took it, retries as loops and the current state glowing |
