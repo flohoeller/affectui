@@ -130,6 +130,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Avatar | `avatar` | Free | A person's picture or initials on a soft color of their own – rounded squares for workspaces, an agent's pixel mark, a status dot and an overlapping group ending in +N |
 | Badge | `badge` | Free | A small status label that carries the color – six soft tones, a leading dot or icon, a live dot that pulses while something runs and a round count up to 99+ |
 | Breakdown Chart | `breakdown-chart` | Pro | Stacked bar chart with measure, slice and segment pickers, a hover breakdown and a linked table |
+| Calendar | `calendar` | Pro | Your meetings by day, week, month or year like a desktop calendar – soft tinted cards with the people and a join link, a line for now and a side panel for the day |
 | Change Summary | `change-summary` | Free | What moved since last time – one metric per row with a colored trend |
 | Compact Breakdown | `compact-breakdown` | Pro | A total split into its parts in one small card – numbers roll, the bar glides and the ranked rows trade places when the period changes |
 | Data Table | `data-table` | Pro | Spreadsheet-style table: select cells and ranges, edit in place, copy and paste, undo and sort |
