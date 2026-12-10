@@ -52,7 +52,7 @@ export function Decision() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | agents | `ConsensusAgent[]` |  | { id, name, color? } – the agents on the left; without a color they take blue, purple, pink, orange and teal in turn |
-| options | `ConsensusOption[]` |  | { id, label, detail? } – the answers on the right; detail is a few words under the label |
+| options | `ConsensusOption[]` |  | { id, label, detail?, icon? } – the answers on the right; detail is a few words on the right under the label, icon a small 14px icon before it |
 | votes | `ConsensusVote[]` |  | { agent, option?, reason? } – one per agent, its latest pick; reason is shown when it disagrees with the consensus |
 | quorum | `number` | `0.5` | The share of agents that must agree – more than this share makes a consensus |
 | round | `number` |  | The round of the debate, shown in the status while it runs |
@@ -73,7 +73,7 @@ export function Decision() {
 
 ### Motion
 
-- A new line draws in from its agent to the answer, with a soft spark at its tip; the vote's dot lands on the answer as the line arrives
+- A new line draws in from its agent to the answer, with a soft spark at its tip; the vote's bar lands on the answer as the line arrives
 - When an agent changes its mind, its old line pulls back into the agent while the new one draws out
 - On a consensus the winning answer lifts onto white, the others step back and the lines that disagree turn dashed
 - An agent still thinking twinkles; the progress circle fills as agents answer
@@ -92,7 +92,7 @@ export function Decision() {
 - Leave option out while an agent is thinking; add reason to agents that may end up disagreeing
 - A majority stands as soon as it is reached, even while others still think; votes for an unknown option or agent are ignored
 - Agents are drawn with their pixel mark from their id, never a bot or sparkles icon
-- The gray behind agents and answers is --ui-cnsc-layer; the consensus green is --ui-cnsc-green
+- The gray behind the agents is --ui-cnsc-layer, the answers sit on white; the consensus green is --ui-cnsc-green; the dissent takes its agent's color
 
 ### Requirements
 
