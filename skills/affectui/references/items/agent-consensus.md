@@ -78,6 +78,7 @@ export function Decision() {
 - When an agent changes its mind, its old line pulls back into the agent while the new one draws out
 - On a consensus the winning answer lifts onto white, the others step back and the lines that disagree turn dashed
 - An agent still thinking twinkles; the progress circle fills as agents answer
+- Nothing jumps: the card glides to its new height, the Consensus badge and the vote counts grow into place and the text beside them slides along; the dissent fades out before the card closes over it
 - With prefers-reduced-motion everything simply appears
 
 ### Responsive
