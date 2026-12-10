@@ -261,6 +261,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | AI Chat / Agent Run | `ai-chat-agents` | Pro | A narrow chat beside the agents working on your prompt – watch each one's steps on a dot grid; when one gets stuck it says so in the chat and you answer right there |
 | AI Chat / Agents | `agent-chat` | Pro | Chat with an orchestrating agent, the agents at work, and a brief to fill in beside it |
 | AI Chat / Double Sidebar | `agent-chat-rail` | Pro | A plain assistant chat with web search in a double sidebar, like Codex and ChatGPT – icons on the page, the chats with a project switcher, and what it found on the right |
+| AI Chat / Fix Connection | `ai-chat-connection` | Pro | A chat that repairs a broken connection – it tests it step by step beside the chat, explains what's wrong and fixes it, but saves nothing until every check passes |
 | AI Chat / Overview | `assistant-overview` | Pro | The AI workspace start page with your numbers under the composer – activity day by day, recent chats, usage, the files it made and this month against the last |
 | AI Chat / Progress | `agent-chat-progress` | Pro | A plain chat with what the assistant is doing beside it, part of the page – its progress step by step, what it made, and the uploads, apps, web search and skills it used |
 | AI Chat / Revenue Analyst | `ai-chat-revenue` | Pro | A chat that answers with charts – ask about revenue and get KPI cards and a weekly line against last year, split by region or a forecast with its likely range |
