@@ -27,6 +27,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Lanes | `agent-lanes` | Pro | Where every agent is right now – a live timeline with a lane per agent, tasks growing into “now”, hand-offs drawn between agents and approvals right on the block |
 | Agent Ledger | `agent-ledger` | Pro | Everything an agent changed in your systems, each change with an undo – pointing at Undo shows what builds on it and what can't be taken back |
 | Agent Loop | `agent-loop` | Pro | A run of agents working in steps – Plan, Build, QA, Review, Security – as a row of cards, with every time the run went back drawn as a counted arc underneath |
+| Agent Mailroom | `agent-mailroom` | Pro | Incoming mail, chats and tickets sort themselves – a dispatcher agent reads each one and sends it down a line to the team on your board that takes it, or to you when unsure |
 | Agent Metro Map | `agent-metro-map` | Pro | A multi-agent run drawn as a metro map – every agent a line, every step a station, lines meeting at an interchange where work is handed over, a train riding each one |
 | Agent Monitor | `agent-monitor` | Pro | One agent at work, as a card – its current step with a clock and the bill so far, the finished steps with each tool's logo, and the exact command when it needs your OK |
 | Agent Org Chart | `agent-org-chart` | Pro | An org chart of people and AI agents – people own agents, reporting lines run between them, and an escalation travels up to the person who owns the agent |
