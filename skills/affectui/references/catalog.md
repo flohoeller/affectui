@@ -69,6 +69,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Extraction Review | `extraction-review` | Pro | Checking what an agent pulled out of documents – every field shows where it came from, and a wrong lookup becomes a failure case the agent learns from |
 | Fallback Chain | `fallback-chain` | Pro | One request finding a model that answers, as a flow diagram – it branches to each model in fallback order, failed branches break red, the one that answers runs on to the response |
 | Fan-out Grid | `fan-out-grid` | Pro | One agent hands a big job to many workers – every task a cell on a live grid that fills in as they get through it, with retries, failures, cost and the time left |
+| Feedback Memory | `feedback-memory` | Pro | See how an agent turns your corrections into rules it keeps – every piece of feedback joins the rule it became, and new rules wait for you to keep or forget them |
 | Flow Builder | `flow-builder` | Pro | An automation drawn as a top-down flow you build in place – a + on every line adds a step, If / else forks into named paths, and a test run sends a light down the line |
 | Guardrail Funnel | `guardrail-funnel` | Pro | The guardrails an agent's traffic passes through, as a funnel – input check, PII redaction, tool allowlist, output check – with how many each stage stopped and what it caught |
 | Handoff Relay | `handoff-relay` | Pro | One task passed from agent to agent like a baton, played back live – every agent a tile with its pixel mark that fills in as the baton travels, and a log of the run |
