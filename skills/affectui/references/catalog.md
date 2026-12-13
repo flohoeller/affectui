@@ -143,6 +143,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | KPI Chart | `kpi-chart` | Pro | Metric card with a multi-line chart and a tooltip that follows the pointer |
 | Metering Chart | `metering-chart` | Pro | Usage per day as soft gradient bars drifting from blue to lilac, with a live bar for today that keeps growing, a Real-time badge and rolling totals |
 | Model Fit | `model-fit` | Pro | Which local open-weight models run on your machine – how much memory each needs, and switching the quantization recolors which ones fit |
+| Model Pull | `model-pull` | Pro | A local model downloading like ollama pull, only calmer – each layer fills its own bar with speed and time left, then the digests are checked and it loads until Ready |
 | Model Usage | `model-usage` | Pro | How much each AI company's models were used – one stacked bar per company with a segment per model, switch between tokens, cost and requests, and see what it all went into |
 | Resizable | `resizable` | Free | Panes side by side or stacked with a line between them you can drag – sizes in percent, minimum and maximum sizes, panes that fold away, and full keyboard control on the handle |
 | Scroll Area | `scroll-area` | Free | A box that scrolls the browser's own way with a slim scrollbar of its own – it shows on hover and while scrolling, with a draggable thumb, both directions and soft fades |
