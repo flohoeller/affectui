@@ -10,7 +10,12 @@ import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type RefO
  * The styles are injected below, so no extra files are needed.
  */
 
-export type FilterOption = { id: string; label: string };
+export type FilterOption = {
+  id: string;
+  label: string;
+  /** A colour dot in front of the label – a calendar's or a tag's colour */
+  color?: string;
+};
 
 export type FilterGroup = {
   id: string;
@@ -217,7 +222,8 @@ export function FilterMenu({
                               <path d="m6 12.5 4 4 8-9" />
                             </svg>
                           </span>
-                          <span className="ui-fm__option-label" dir="auto" title={o.label}>
+                          {o.color && <i className="ui-fm__option-dot" style={{ background: o.color }} aria-hidden="true" />}
+                        <span className="ui-fm__option-label" dir="auto" title={o.label}>
                             {o.label}
                           </span>
                         </button>
@@ -451,6 +457,7 @@ const css = /* css */ `
   transition: background-color 160ms ease;
 }
 .ui-fm__option-label { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; text-align: start; }
+.ui-fm__option-dot { flex: none; width: 8px; height: 8px; border-radius: 3px; }
 .ui-fm__option:hover { background: var(--ui-fm-row-hover); }
 .ui-fm__option:focus-visible { outline-offset: -2px; }
 .ui-fm__box {

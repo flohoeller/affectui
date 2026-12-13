@@ -37,7 +37,7 @@ export function DealFilters() {
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| groups | `FilterGroup[]` |  | Required. Each { id, label, options: { id, label }[], chipPrefix? } |
+| groups | `FilterGroup[]` |  | Required. Each { id, label, options: { id, label, color? }[], chipPrefix? } – color puts a dot in front of the option |
 | value | `Record<string, string[]>` |  | Picked option ids per group – makes it controlled |
 | defaultValue | `Record<string, string[]>` | `{}` | Starting filters when uncontrolled |
 | onChange | `(value) => void` |  | Called with the new filters after every change |

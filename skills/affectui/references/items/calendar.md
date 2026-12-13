@@ -63,6 +63,7 @@ export function Meetings() {
 | startHour / endHour | `number` |  | The hours on the grid – 8 to 18 when left out; meetings outside are cut to them |
 | today | `string` |  | Where the pink line for now is – the real today when left out |
 | onEventClick | `(event: CalendarEvent) => void` |  | A click on a meeting's title – makes titles buttons in the week view too |
+| bar | `boolean` | `true` | The bar with the range, the views, ‹ › and Today – turn it off when your page has its own; ‹ › then sit in the corner of the grid |
 | className | `string` |  | An extra class on the root |
 
 ### Keyboard

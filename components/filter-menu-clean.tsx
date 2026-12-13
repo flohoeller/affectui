@@ -12,7 +12,12 @@ import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type RefO
  * The styles are injected below, so no extra files are needed.
  */
 
-export type FilterOption = { id: string; label: string };
+export type FilterOption = {
+  id: string;
+  label: string;
+  /** A colour dot in front of the label – a calendar's or a tag's colour */
+  color?: string;
+};
 
 export type FilterGroup = {
   id: string;
@@ -279,6 +284,7 @@ export function FilterMenu({
                             <path d="m4.25 8.25 2.5 2.5 5-5.5" />
                           </svg>
                         </span>
+                        {o.color && <i className="ui-fmc__option-dot" style={{ background: o.color }} aria-hidden="true" />}
                         <span className="ui-fmc__option-label" dir="auto" title={o.label}>
                           {o.label}
                         </span>
@@ -498,6 +504,7 @@ const css = /* css */ `
 }
 .ui-fmc__option:hover { background: var(--ui-fmc-wash); transition-duration: 90ms; }
 .ui-fmc__option-label { min-width: 0; text-align: start; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ui-fmc__option-dot { flex: none; width: 8px; height: 8px; border-radius: 3px; }
 /* Checkbox: 14px with a hairline, blue when picked; the check draws itself in */
 .ui-fmc__box {
   display: grid;
