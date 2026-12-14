@@ -1,6 +1,6 @@
 # Agent / Roadmap (Pro)
 
-Everything your agents work on over the year on one roadmap – what lands when, what's late and what waits on what, filtered by state or agent
+What your agents work on over the coming weeks, day by day – what lands when, what's late, what waits on you or on other work, filtered by state or agent
 
 - Page: https://www.affectui.com/screens/agents-roadmap
 - Section: Screens · App screens
@@ -9,12 +9,12 @@ Everything your agents work on over the year on one roadmap – what lands when,
 
 ### When to use
 
-- A team of agents with long-running work – migrations, backfills, reviews, translations, reports – and you want to see what lands when, what's late and what waits on what
-- One page for the whole year: the roadmap fills it, and the filter at the top right narrows it to states – on track, at risk, off track, needs you, done – or to agents
+- A team of agents with work that takes days rather than minutes – big batches held back by rate limits, work that waits on a person's review, work that waits on other work – and you want to see what lands when, what's late and what waits on what
+- Six weeks on one page, day by day: last week's finished work on the left, what runs now around today, what comes next on the right – the filter at the top right narrows it to states (on track, at risk, off track, needs you, done) or to agents
 
 ### When not to use
 
-- Every run of the last hours – use Agent / Executions
+- Every run of the last hours, minute by minute – use Agent / Executions
 - One run step by step – use Run Detail or Agent / Step Inspector
 
 ### Usage
@@ -26,8 +26,8 @@ export default function Page() {
   return (
     <AgentsRoadmapScreen
       lanes={plan.lanes}
-      from="2026-01-05"
-      to="2027-01-24"
+      from="2026-05-25"
+      to="2026-07-05"
       onOpen={(lane) => analytics.track("lane_open", lane.id)}
       onAction={(lane) => approvals.open(lane.id)}
       onNavigate={(label) => router.push(routes[label])}
@@ -41,8 +41,8 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | lanes | `RoadmapLane[]` |  | The work on the roadmap – Agent Roadmap's lanes: name, icon, agent, start, target, projected, progress, what it waits on |
-| from | `string` | `"2026-01-05"` | The first day the roadmap shows |
-| to | `string` | `"2027-01-24"` | The last day the roadmap shows |
+| from | `string` | `"2026-05-25"` | The first day the roadmap shows |
+| to | `string` | `"2026-07-05"` | The last day the roadmap shows – up to eight weeks show single days, longer spans weeks |
 | today | `string` | `"2026-06-09"` | Today – the line on the roadmap |
 | onOpen | `(lane: RoadmapLane) => void` |  | Called when a lane is clicked – it also opens the lane's card |
 | onAction | `(lane: RoadmapLane) => void` |  | Called by the button in a lane's card that needs you |
