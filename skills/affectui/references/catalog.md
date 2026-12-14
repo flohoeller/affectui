@@ -102,6 +102,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Scheduled Runs | `scheduled-runs` | Pro | Agent tasks sorted into a week of sessions – each session has a usage limit, small tasks fill the gaps and big ones are split across sessions |
 | Self-Review Loop | `self-review-loop` | Pro | An agent that critiques and rewrites its own work until it passes – every round a turn of a spiral winding in, the score rising in the middle |
 | Source Map | `source-map` | Pro | What a model pulled out of a document, with a line from every typed field to the words it came from – and "Not in input" where it would otherwise have to guess |
+| Taint Flow | `taint-flow` | Pro | How a prompt injection spreads through an agent run – a sequence diagram where everything touched by untrusted content turns red until a guardrail stops it |
 | Threat Model | `threat-model` | Pro | Where an agent's data goes, as a data-flow diagram with trust boundaries – every flow says what it carries, and personal data leaving unredacted turns red with its fix |
 | Token Budget | `token-budget` | Pro | How many tokens an agent's runs take against a limit – the average per run large, every run as a bar in its model's color, the part above the limit in pink |
 | Token Flow | `token-flow` | Pro | Where an agent's tokens and cost go, as a Sankey diagram of cards – system prompt, tool results and memory flow into the models and on into answered, retried or cancelled |
