@@ -53,8 +53,13 @@ export function Board() {
 | agents | `BoardAgent[]` |  | { id, name, logo?, tone?, status? } – the top row; without a logo an agent gets its pixel mark, tone colours its lines and sparks |
 | projects | `BoardProject[]` |  | { id, name, source?, needs? } – the middle row; needs { agent?, text } turns it red with Needs you and Review |
 | outputs | `BoardOutput[]` |  | { id, name, icon? } – the bottom row, what the work turns into; left out, the board has two rows |
+| leads | `BoardLead[]` |  | { id, name, logo?, tone?, agents } – an optional row above the agents: who hands them work; a spark then starts at the lead |
+| destinations | `BoardDestination[]` |  | { id, name, icon?, from } – an optional row below the outputs: where they end up; a spark then runs on into it |
 | updates | `BoardUpdate[]` |  | { id, agent, project, text, output?, ref? } – oldest first; they draw the lines, fill the counts and the activity bars |
 | onReview | `(project) => void` |  | A click on Review on a project that waits for you |
+| onOpen | `({ kind, id }) => void` |  | A click or Enter on a card – kind is agent, project or output; set, the cards become buttons, e.g. to open a window with its details |
+| highlight | `string \| null` |  | An agent's, project's or output's id – its lines and the cards they join stay, everything else fades back |
+| onHighlight | `(id \| null) => void` |  | The pointer or the focus on a card; hand it back as highlight to trace a card's work on hover |
 | title | `string` |  | A name for screen readers – "Agent board" by default |
 | className | `string` |  | An extra class on the root |
 
@@ -62,7 +67,7 @@ export function Board() {
 
 - The rows are lists named Agents, Projects and Outputs; every card is reachable with Tab
 - Each card is named with what matters – "Claude Code: working, 4 updates", "billing-api, needs you: Sign off the Stripe v2 migration", "Pull requests: 3, latest #603"
-- Review is a real button inside its project
+- Review is a real button inside its project; with onOpen every card is a button too, opened with Enter or Space
 - Each new update is announced – "Codex: Opened PR #604 in Design system"
 - The lines, sparks and activity bars are decoration and hidden from screen readers
 - A focus ring shows only for the keyboard
@@ -72,6 +77,7 @@ export function Board() {
 - A new update runs as a spark with a fading tail along its line – into the project, behind its card and on into the output
 - Where it lands, the last update blurs in, the count ticks up and a new bar grows into the activity strip
 - The lines draw in once; an agent's dot turns green while it works
+- With highlight the other cards and lines fade back in 200ms; the lines it keeps grow firmer
 - Reduced motion lands every update at once, without sparks
 
 ### Responsive
