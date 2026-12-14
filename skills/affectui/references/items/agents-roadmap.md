@@ -48,7 +48,7 @@ export default function Page() {
 | onAction | `(lane: RoadmapLane) => void` |  | Called by the button in a lane's card that needs you |
 | loading | `boolean` |  | Gray lines in the roadmap |
 | empty | `boolean` |  | Nothing planned yet |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar – its mark sits white on a black square |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
 | className | `string` |  | Extra class on the root |
 

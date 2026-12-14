@@ -68,6 +68,7 @@ export function Roadmap() {
 | after | `string \| string[]` |  | The lane or lanes this one waits on – a line runs from each one's end into this lane's start |
 | from / to | `string` |  | The first and last day shown – a week around all lanes when left out |
 | today | `string` |  | Where the blue line is – the real today when left out |
+| grid | `number` |  | In a day view, a faint dashed line every this many days – none right next to a month line. Off when left out |
 | onAction | `(lane: RoadmapLane) => void` |  | The button next to what needs you, in a lane's card |
 | onOpen | `(lane: RoadmapLane) => void` |  | A click on a lane – it also opens the lane's card |
 | className | `string` |  | An extra class on the root |
