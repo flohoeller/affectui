@@ -113,6 +113,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Tool Calls Network | `tool-calls-network` | Pro | Every LLM and tool call of an agent run as rows, like the Network tab of DevTools – a waterfall per call, filters, sorting, and each call's request, response and retries as JSON |
 | Trace Waterfall | `trace-waterfall` | Pro | Where the time and money of an agent run go – every LLM call, tool call and sub-agent as a bar on a live timeline, with cost per step and the slowest call marked |
 | Voice Session | `voice-session` | Pro | A live voice call with an agent – both voices as audio waves with the pause between them measured, the words as they are spoken, voice-to-voice latency split up against a budget |
+| Workflow Run Timeline | `workflow-run-timeline` | Pro | The runs of an automation on a time axis – each run a track with its phases as colored segments, a now line, and the approvals still waiting on a person |
 
 ### Chat
 
