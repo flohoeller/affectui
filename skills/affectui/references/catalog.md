@@ -57,6 +57,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Conflict Radar | `conflict-radar` | Pro | Agents on their own branches at once, and where they collide – a row per file, a column per agent, each one's way in a sentence to pick from, and Merge once all are settled |
 | Context Compaction | `context-compaction` | Pro | An agent's context window filling up and being compacted – a bar of slices as wide as their tokens, folding into one summary row, or by hand with Compact now |
 | Context Map | `context-map` | Pro | What fills an agent's context window, as a living treemap – system prompt, tools, memory, files and chat as tiles that glide as it grows, and compaction squeezing old turns |
+| Context Relay | `context-relay` | Pro | An agent working through its task queue until its context window runs full, then handing the rest to a fresh instance with a short handoff note |
 | Context Window | `context-window` | Pro | What fills the model's context, as a field of cells – hover a part to light it up, remove files, and compact the conversation while its cells shimmer and clear |
 | Cost Waterfall | `cost-waterfall` | Pro | Where the money and tokens of an agent run go – every LLM call, tool call and sub-agent as a waterfall step, the most expensive on top, with a switch between cost and tokens |
 | Critical Path | `critical-path` | Pro | An agent run's spans on a timeline, one lane per agent – the critical path that decides when the run ends in full tint, and drag a span to see a what-if |
