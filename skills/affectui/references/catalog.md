@@ -246,6 +246,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 
 | Item | Slug | | What it is |
 | --- | --- | --- | --- |
+| Accounts / Database | `accounts-database` | Pro | The companies a research agent tracks, as an airy table – each with its mark, the signal the agent found, how its team grew and how well it fits you |
 | Agent / Activity | `agent-activity` | Pro | What your agent did – every step as a sentence with its app's logo, who let it, grouped by day, and Undo while it can still be taken back |
 | Agent / Agents | `agents` | Pro | Your team of agents in one place – calm cards with each agent's pixel mark, role and status; one opens on the right with its runs, and New agent draws the mark as you type |
 | Agent / Executions | `agent-executions` | Pro | Every run of a team of agents as one waterfall on a shared timeline, with a side panel to approve, retry or follow each run |
