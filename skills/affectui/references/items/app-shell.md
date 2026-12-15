@@ -46,7 +46,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 | children | `ReactNode` |  | The page shown next to the sidebar |
 | active | `string` |  | Label of the menu item or project that is open |
 | onNavigate | `(label: string) => void` |  | Called with the label of a menu item or project when it is clicked |
-| workspace | `string` | `"Acme"` | Workspace name; its first letter becomes the logo |
+| workspace | `string` | `"affectui"` | Workspace name; its first letter becomes the logo (affectui shows its own mark) |
 | user | `{ name: string; avatar?: string; email?: string }` | `{ name: "Alex Morgan" }` | Account at the bottom; without an avatar it shows initials. Its menu opens with picture, name and email, then language, appearance, integrations, settings, apps, changelog, help and log out |
 | nav | `ShellNavItem[]` | `New chat, Folders, Integrations` | Menu items, each { label, icon } |
 | projects | `string[]` |  | Project list under the menu |

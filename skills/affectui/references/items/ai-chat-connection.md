@@ -47,7 +47,7 @@ export default function Page() {
 | chats | `ShellChat[]` |  | The chats in the sidebar |
 | loading | `boolean` |  | Gray lines in the chat and the connection |
 | empty | `boolean` |  | Nothing asked yet – the assistant offers to test the connection |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
 | className | `string` |  | Extra class on the root |
 

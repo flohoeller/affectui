@@ -42,7 +42,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar – and the brand the analysis counts mentions of |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar – and the brand the analysis counts mentions of |
 | title | `ReactNode` | `"Explore what people are prompting ChatGPT"` | The heading over the field |
 | prompts | `{ id; text; volume; change; trend? }[]` |  | What the field completes from: each prompt with how many times a month people ask it and how much that changed since last month |
 | popular | `{ id; text; volume; change; trend? }[]` |  | Popular keywords, on the left |

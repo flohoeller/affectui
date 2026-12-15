@@ -23,7 +23,7 @@ Nodes on a canvas joined by curves – drag them in from a palette, set each one
 import { WorkflowBuilderScreen } from "@/components/ui/workflow-builder";
 
 export default function Page() {
-  return <WorkflowBuilderScreen workspace="Northwind" project="Customer onboarding" onNavigate={(label) => router.push(routes[label])} />;
+  return <WorkflowBuilderScreen workspace="affectui" project="Customer onboarding" onNavigate={(label) => router.push(routes[label])} />;
 }
 ```
 
@@ -32,7 +32,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
-| workspace | `string` | `"Northwind"` | Organisation in the path and the sidebar's workspace |
+| workspace | `string` | `"affectui"` | Organisation in the path and the sidebar's workspace |
 | project | `string` | `"Customer onboarding"` | Project in the path |
 | user | `{ name: string; avatar?: string }` | `{ name: "Alex Morgan" }` | Account at the bottom of the sidebar |
 | loading | `boolean` | `false` | A saved workflow is being opened: gray cards where the nodes sit and neutral curves, Run off – the palette, path bar and toolbar stay real |

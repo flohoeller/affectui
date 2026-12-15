@@ -50,7 +50,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item – and with "Tasks" / "Inbox" when onOpenTask / onOpenInbox are left out |
-| workspace | `string` | `"Fieldwork"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | messages | `({ id; role: "user"; text; at; attachments?; status?: "sent" \| "queued" \| "sending" \| "failed" } \| { id; role: "agent"; at; parts; streaming?; stopped? })[]` |  | The conversation. An agent message is parts: { kind: "text", text } · { kind: "tools", id, tools: { id, label, icon?, status: "running" | "done" | "failed" | "stopped", startedAt?, ms?, error? }[] } · { kind: "task", task: { id, title, status, steps?: { done, total }, done? } } · { kind: "decision", ask: { id, question, task, kind? } } · { kind: "artifacts", names } · { kind: "error", text, retry? }. Stream by appending to the last text part and keep streaming: true until it ends. Pass a stable array (state) – the screen follows it. Left out: sample content, and anything you send gets a sample reply |
 | onSend | `(text: string, attachments: ThreadAttachment[]) => void` |  | Called when a message goes out – written offline, it waits as "Waiting to send" and is called once you're back online. Attachments are the uploads that finished |
 | onStop | `() => void` |  | Stop, or Esc in the field, while an answer streams |

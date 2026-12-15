@@ -41,7 +41,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item – and with "Tasks" from the empty state |
-| workspace | `string` | `"Fieldwork"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | items | `{ id; kind: "decision" \| "pick" \| "approval" \| "question"; question; context?; task; at; unread?; options?; facts?; suggestions?; done? }[]` |  | Everything the orchestrator asked. at is a timestamp in ms; options { id, title, summary?, recommended?, pros?, cons?, wireframe?, preview? } for decision and pick – the recommended one is chosen when it opens; facts { label, value } for approval; suggestions for question; done { answer, at, label? } lists it under Done. Pass a stable array (state) – the screen follows it when it changes |
 | running | `number` | `3` | How many tasks keep running – the line under "You're all caught up" |
 | defaultTab | `"open" \| "done"` | `"open"` | The list the screen opens with |

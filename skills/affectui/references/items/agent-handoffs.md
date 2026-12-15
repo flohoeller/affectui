@@ -52,7 +52,7 @@ export default function Page() {
 | onStop | `() => void` |  | Stop run |
 | loading | `boolean` |  | Gray head, lanes and rows |
 | empty | `boolean` |  | The run hasn't started – a note in place of the diagram |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
 | className | `string` |  | Extra class on the root |
 

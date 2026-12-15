@@ -59,7 +59,7 @@ export default function Page() {
 | onKeep | `(id: string) => void` |  | Called with Keep on a memory under To review |
 | onOpenSource | `(memory: AgentMemory) => void` |  | Called with Open next to where it came from – without it the screen calls onNavigate("Thread") or onNavigate("Agent Inbox") for a decision |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
-| workspace | `string` | `"Fieldwork"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | labels | `{ memory?; saved?; review?; reviewShort?; aboutYou?; everywhere?; remember?; keep?; dontKeep?; forget?; undo?; … }` |  | Labels, e.g. for a translation |
 | user | `{ name: string; avatar?: string }` | `{ name: "Alex Morgan" }` | Account at the bottom of the sidebar |
 | loading | `boolean` |  | While your memories load: gray rows under gray group heads in the list and gray lines in the Memory panel, in the shape of the real ones (the shared Skeleton) |

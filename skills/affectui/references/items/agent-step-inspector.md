@@ -45,7 +45,7 @@ export default function Page() {
 | onAsk | `(step: string, item: string, question: string) => void` |  | Called when a question is asked about an item – stream your agent's answer into your copy of the screen |
 | loading | `boolean` |  | Gray lines in the steps, the list and the item |
 | empty | `boolean` |  | The run hasn't happened yet – Run step plays it |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
 | className | `string` |  | Extra class on the root |
 

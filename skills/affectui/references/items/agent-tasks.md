@@ -44,7 +44,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item – with "Agent Orchestration" from Show agents, and with "Inbox" from Decide when there's no onOpenInbox |
-| workspace | `string` | `"Fieldwork"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | tasks | `{ id; title; project; status?: "planning" \| "running" \| "paused"; statusText?; steps?; artifacts?; asks?; needs?; updatedAt; done?; goal?; started?; history?; decided? }[]` |  | Every task. statusText is where it is in words ("Writing the draft") – without it the status and its asks say it; steps { label, done? } fill the ring and show as 2/4; asks are what waits on you in the Inbox (see below) – the amber Needs you counts them; needs is that count for a task without asks listed; updatedAt a timestamp in ms; done lists it under Done ("Done · Tue"); history is what happened so far, newest first; decided { question, answer, at } what you chose for it before. Pass a stable array (state) – the screen follows it when it changes |
 | tasks[].asks | `{ id; question; kind?: "decision" \| "pick" \| "approval" \| "question" }[]` |  | What the task waits on you for – the Inbox's items, by their ids there. The row's Needs you counts them (and the sidebar's Inbox count adds them up); the panel shows "1 decision waiting" with the first question and a dark Decide that calls onOpenInbox with its id. The decision itself is made in the Inbox |
 | projects | `string[]` | `in the order they appear in tasks` | The projects, in the order their groups show – and the choices for a new task |

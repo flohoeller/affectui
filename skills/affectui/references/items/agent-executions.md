@@ -50,7 +50,7 @@ export default function Page() {
 | onRunNow | `() => void` |  | Run now in the head |
 | loading | `boolean` |  | Gray rows, bars and panel |
 | empty | `boolean` |  | Nothing has run yet – a note in place of the waterfall |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
 | className | `string` |  | Extra class on the root |
 

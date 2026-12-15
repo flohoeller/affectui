@@ -49,7 +49,7 @@ export default function Page() {
 | onAnswers | `() => void` |  | The answers button |
 | loading | `boolean` |  | A gray map that breathes and gray rows |
 | empty | `boolean` |  | No answers yet – the map stays gray with a short note, the list says so too |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | className | `string` |  | Extra class on the root |
 
 ### Keyboard

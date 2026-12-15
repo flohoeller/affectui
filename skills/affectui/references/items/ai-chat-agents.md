@@ -43,7 +43,7 @@ export default function Page() {
 | chats | `ShellChat[]` |  | The chats in the sidebar |
 | loading | `boolean` |  | Gray lines in the chat and gray cards on the canvas |
 | empty | `boolean` |  | No run yet – the team waits, idle, and the assistant offers a first prompt |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
 | className | `string` |  | Extra class on the root |
 

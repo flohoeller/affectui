@@ -52,7 +52,7 @@ export default function Page() {
 | onPreset | `(preset: "cautious" \| "balanced" \| "handsoff") => void` |  | Called with a preset after the screen has set every rule by it |
 | onSelect | `(appId: string) => void` |  | Called when an app is opened |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
-| workspace | `string` | `"Fieldwork"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | labels | `{ permissions?; intro?; autonomy?; allowLong?; askLong?; neverLong?; locked?; cautious?; balanced?; handsoff?; reads?; changes?; care?; … }` |  | Labels, e.g. for a translation |
 | user | `{ name: string; avatar?: string }` | `{ name: "Alex Morgan" }` | Account at the bottom of the sidebar |
 | loading | `boolean` |  | While your apps and rules load: gray rows for the apps, the red lines and the open app, in the shape of the real ones (the shared Skeleton) |

@@ -43,7 +43,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | project | `string` | `"Market research"` | Project in the path |
 | runId | `string` | `"run_8f3a2c"` | The run in the path – its menu lists earlier runs, Compare, Copy run ID and Download trace |
 | agents | `{ id; parent?; name; role; task; model; maker?; mark?; tools?; status; start?; end?; tokensIn?; tokensOut?; tokensCached?; cost?; rate?; ask?; error?; retryOf?; tasks?; context? }[]` |  | Every agent – the one without a parent is the orchestrator on top. status is queued, running, waiting, done, failed or stopped; start and end in ms from the start of the run; cost is its own, the branch is summed up; rate { tokens, cost } per second keeps a running agent ticking; ask is what a waiting agent asks you, error what failed, retryOf the agent it retries; tasks are the items of its task list |

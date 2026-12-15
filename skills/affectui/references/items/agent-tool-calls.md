@@ -44,7 +44,7 @@ export default function Page() {
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | onNavigate | `(label: string) => void` |  | Called with the label of a sidebar item |
-| workspace | `string` | `"Northwind"` | The workspace in the sidebar |
+| workspace | `string` | `"affectui"` | The workspace in the sidebar |
 | agent | `{ id; name; task; model; maker? }` |  | The agent in the middle – its pixel mark comes from its id; maker (anthropic, openai, google) picks the model's mark |
 | tools | `{ id; name; fn; logo?; icon?; source; description; mode?: "auto" \| "ask" \| "off"; params?: { name; type; required? }[] }[]` |  | Its tools – logo is the app's own mark (any node; the sample has Chrome, a macOS folder, Notion, Stripe, Linear, Slack and Gmail), icon a Hugeicons glyph for tools without one. source is the small tag (Built-in, MCP · Notion), fn the function the model calls; mode is how it may run: on its own, after someone approves each call, or not at all |
 | calls | `{ id; tool; at; ms?; status: "running" \| "waiting" \| "done" \| "failed" \| "rejected"; input; output?; error?; tokens?; run? }[]` |  | Every call, in any order – at is a timestamp in ms, input the arguments as an object, tokens what the result added to the agent's context. A running call counts up; a waiting one can be approved or rejected in its panel |
