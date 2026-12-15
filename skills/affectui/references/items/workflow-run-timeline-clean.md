@@ -43,7 +43,7 @@ export function Runs({ runs }: { runs: WorkflowRun[] }) {
 | --- | --- | --- | --- |
 | runs | `WorkflowRun[]` |  | The runs, one per row – each with a label, an optional subject and its phases; scheduled runs are drawn faded at their planned time. until is when a run is planned to be finished, e.g. its follow-up date: its track runs on to it past now |
 | from | `number \| Date` |  | Where the axis starts – runs wholly before or after the range are left out |
-| to | `number \| Date` |  | Where the axis ends – hour ticks are spaced 1, 3, 6, 12 or 24 hours apart to fit the width |
+| to | `number \| Date` |  | Where the axis ends – ticks are spaced to fit the width, from 1 to 24 hours; a range under a day is a live view in seconds or minutes, with no day row and a dashed line at every time |
 | now | `number` |  | A clock you control – without it the now line follows real time |
 | labels | `Partial<Record<PhaseKind, string>>` |  | Your own names for the kinds in the legend: trigger, lookup, agent, approval, action, wait, record |
 | onShift | `(dir: -1 \| 1) => void` |  | Shows buttons beside the range to move it earlier or later |

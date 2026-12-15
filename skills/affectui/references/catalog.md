@@ -326,6 +326,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Mission Control | `mission-control` | Pro | All agents at a glance – what happened since you looked on top, who runs under whom in the middle and what needs you on the side, with one filter for all three |
 | Mission Timeline | `mission-timeline` | Pro | All agents at a glance on one clock – what happened since you looked, every agent on its own lane and what needs you on the side, with one filter for all three |
 | Run Inspector | `run-inspector` | Pro | One agent run on one screen – who started whom as a live tree, every agent's calls as small bars on its card, and a click opens a call with its error right under it |
+| Workflow Monitor | `workflow-monitor` | Pro | An agent at work in its browser with a live log below – every page it visits gets a row, every click and entry a dot, and Take over hands you the screen |
 
 ### Integrations
 
