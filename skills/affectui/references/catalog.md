@@ -40,6 +40,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Sequence | `agent-sequence` | Pro | One agent run as a sequence diagram – a lifeline for you, every agent and every tool, with calls solid, replies dashed and parallel or retried messages in frames |
 | Agent State Machine | `agent-state-machine` | Pro | One agent as a state diagram – every state a card, every transition a line with a count of how often the run took it, retries as loops and the current state glowing |
 | Agent Steering | `agent-steering` | Pro | Steer an agent while it works – queue a note for the next step and watch it glide into the plan when the agent picks it up, or interrupt right away |
+| Agent Task Queue | `agent-task-queue` | Pro | The jobs waiting for one agent as a stack of cards – what it is on, what comes next and how long each takes, opening into a list you can reorder |
 | Agent Time Split | `agent-time-split` | Pro | Where an agent's time went – working, tool calls, waiting on you and idle – as a strip of thin ticks under the total, with every part's time and share below |
 | Agent Timing | `agent-timing` | Pro | An agent run as a timing diagram – a signal line per agent that steps up when it thinks or calls a tool, with hand-offs drawn straight between rows |
 | Agent Trail | `agent-trail` | Pro | The steps an agent works through, as one quiet trail – done steps with their time, the current one branching into live sub-steps, approvals waiting with a dashed ring |
