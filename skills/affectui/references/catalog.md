@@ -83,6 +83,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Inline Diff | `inline-diff` | Pro | AI edits to prose shown inline – struck and added words you accept or reject one by one, with keys, a popover and undo |
 | Judge Bracket | `judge-bracket` | Pro | How an LLM judge picks the best of several attempts, as a tournament – two answers at a time, the preferred one moves on, and every match opens both side by side with why |
 | Latency Range | `latency-range` | Pro | How fast an agent answers, hour by hour, like a blood-pressure chart – every hour as a bar from p50 to p95, pink above the target, the latest large and in blue |
+| Mail Compose | `mail-compose` | Pro | An email an agent writes for you while you watch – {variables} as softly tinted pills, links with their logo and recipients picked from your contacts, ready to edit and send |
 | Memory Graph | `memory-graph` | Pro | An agent in the middle with what it remembers and the tools it can reach in a ring around it – every memory a card with its source, a light running to each tool it uses |
 | Memory Panel | `memory-panel` | Pro | What the assistant remembers about you, grouped and editable – a master switch, category filters, and on every memory edit in place, pause or forget with Undo on the tray |
 | Model Router | `model-router` | Pro | How a gateway splits its traffic across AI models – streaks of light into each model's line, as wide as its share; pick Cost, Balanced or Quality and the split and price change |
