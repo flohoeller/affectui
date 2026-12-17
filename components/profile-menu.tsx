@@ -307,7 +307,7 @@ const css = /* css */ `
   grid-template-columns: minmax(0, 1fr);
   gap: 2px;
   max-height: 380px;
-  overflow-y: auto;
+  overflow-x: hidden; overflow-y: auto;
   overscroll-behavior: contain;
 }
 .ui-pm__item {

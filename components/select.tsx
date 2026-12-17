@@ -466,7 +466,7 @@ const css = /* css */ `
   box-shadow: var(--ui-sel-shadow-menu);
   color: var(--ui-sel-ink);
   font: inherit;
-  overflow-y: auto;
+  overflow-x: hidden; overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
   transform-origin: top center;

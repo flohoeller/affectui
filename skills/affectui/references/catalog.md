@@ -296,6 +296,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Folders / Overview | `files` | Pro | Folder overview with tabs, search, sort, grid/list toggle and file templates |
 | Integrations | `integrations` | Pro | App directory with a sticky header, categories, search and connect states |
 | Kanban Board | `kanban` | Pro | Issues on a board by priority – drag cards between columns, switch to a list, filter and sort |
+| Mail / Inbox | `mail-inbox` | Pro | A mailbox a mail agent sorts for you – what needs you, what it already drafted a reply to and what is only an update, each in a group you can fold |
 | Onboarding | `onboarding` | Pro | First-run flow of an AI workspace: workspace setup, tool connections, team invites and a first agent, with a getting-started checklist |
 | Onboarding / Brand | `onboarding-brand` | Pro | Second step of setting up an AI assistant: the company's name and the short forms customers use, suggested from the website, while the assistant's card fills in as you type |
 | Onboarding / Ready | `onboarding-ready` | Pro | Last step of setting up an AI assistant: a quiet summary of what it learned from, its name, voice and handover, each with Edit, before the dashboard comes alive |

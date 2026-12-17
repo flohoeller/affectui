@@ -67,6 +67,8 @@ export function Outreach({ draft }: { draft: { writing: boolean } }) {
 | model / models | `MailModel / MailModel[]` |  | { name, logo? } – the model it writes with, and the ones to pick from |
 | onModelChange | `(model) => void` |  | Another model was picked |
 | onDraft | `() => void` |  | Draft with AI was clicked – usually sets writing again |
+| onPrompt | `(prompt: string) => void` |  | Draft with AI asks first: a field opens above the buttons, Enter hands you what was typed – set the lines and writing from it. Takes the place of onDraft |
+| promptPlaceholder | `string` | `"What should it say?"` | The prompt field's placeholder |
 | onChange | `({ subject, text }) => void` |  | Every edit of the subject or the text; pills come back as {name} |
 | onRecipientsChange | `(to) => void` |  | Someone was added or removed |
 | onAttach | `(files: File[]) => void` |  | Files picked with the paperclip |
@@ -81,6 +83,7 @@ export function Outreach({ draft }: { draft: { writing: boolean } }) {
 - People are buttons that open their card; the × to remove one shows on hover and on keyboard focus
 - Add opens a dialog with a combobox: arrows move through the people, Enter adds a typed email (or several, split by commas) and closes, Escape closes and focus goes back to Add
 - The model menu is a menu of radio items with arrow keys and Escape; a focus ring shows only for the keyboard
+- ⌘Enter (Ctrl+Enter) sends from anywhere in the card; with onPrompt, Draft with AI opens a field where Enter writes and Escape closes
 
 ### Motion
 
@@ -93,8 +96,8 @@ export function Outreach({ draft }: { draft: { writing: boolean } }) {
 
 - Every line has a fixed height, so nothing moves while the agent writes
 - The To line stays one line: whoever doesn't fit goes into a "+4" chip with their faces, which lists them on click
-- The Add window floats over the nearest positioned parent with a soft shadow – give the screen around it position: relative
-- Discard hides below 420px
+- The Add window opens right under Add, inside the card, with a soft shadow
+- Discard hides below 420px; below 340px Send keeps only its icon
 - Light and dark: switches when an ancestor (usually <html>) has the class dark or data-theme="dark"
 
 ### Notes for AI

@@ -75,6 +75,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
 ### Keyboard
 
+- Shift / F10: On a work area tab: Close, Close others, Close tabs to the right, Close all – a right click opens the same menu
 - ← → / Home / End: Work area tabs: one Tab stop – move between the tabs, the one you land on comes to the front
 - Delete / Backspace: Close the focused tab – its neighbour comes to the front and takes the focus; closing the last one folds the work area away and the focus moves to its open button
 - Enter / Space: On +: a New tab, focused

@@ -313,7 +313,7 @@ const css = /* css */ `
 
 /* Actions: quiet rows, a subtle fill on hover that fades out again */
 /* The column may shrink, so long labels shorten instead of widening the card; a long list scrolls */
-.ui-pmc__items { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; max-height: 320px; overflow-y: auto; overscroll-behavior: contain; }
+.ui-pmc__items { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; max-height: 320px; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
 .ui-pmc__item {
   display: flex;
   align-items: center;

@@ -737,7 +737,7 @@ const css = /* css */ `
   gap: 1px;
   flex: 1 1 auto;
   min-height: 0;
-  overflow-y: auto;
+  overflow-x: hidden; overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
 }

@@ -516,7 +516,7 @@ const css = /* css */ `
   font-family: var(--aui-font, "Inter", "InterVariable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
   font-size: 13px;
   line-height: 20px;
-  overflow-y: auto;
+  overflow-x: hidden; overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-font-smoothing: antialiased;
   transform-origin: top left;
