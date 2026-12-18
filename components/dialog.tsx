@@ -306,9 +306,21 @@ function Layer({
     }
     firstOpen.current = false;
 
+    // Escape inside an open list (a combobox, select or menu in the dialog) closes only that list: the key goes on to
+    // the control, and the browser's close request it sets off is ignored – the next Escape closes the dialog
+    let listEscape = false;
+    let listTimer = 0;
+    const inOpenList = (t: EventTarget | null) => {
+      const hit = t instanceof Element ? t.closest('[aria-expanded="true"], :popover-open') : null;
+      return !!hit && hit !== el && el.contains(hit);
+    };
     // Escape: the native cancel when modal, a key listener when contained
     const cancel = (e: Event) => {
       e.preventDefault();
+      if (listEscape) {
+        listEscape = false;
+        return;
+      }
       if (!blocked.current) dismiss.current();
     };
     // Closed by the browser itself (a second Escape) – tell the owner; while busy it opens again
@@ -321,6 +333,12 @@ function Layer({
     };
     const key = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        if (inOpenList(e.target)) {
+          listEscape = true;
+          window.clearTimeout(listTimer);
+          listTimer = window.setTimeout(() => (listEscape = false));
+          return;
+        }
         // Keeps a page's own Escape (closing a detail view) from firing as well
         e.stopPropagation();
         if (!modal && !e.defaultPrevented) cancel(e);
@@ -331,6 +349,7 @@ function Layer({
     el.addEventListener("close", closed);
     el.addEventListener("keydown", key);
     return () => {
+      window.clearTimeout(listTimer);
       el.removeEventListener("cancel", cancel);
       el.removeEventListener("close", closed);
       el.removeEventListener("keydown", key);
