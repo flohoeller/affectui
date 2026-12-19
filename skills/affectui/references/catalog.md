@@ -292,7 +292,9 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | AI Search / Regions | `brand-regions` | Pro | Where a brand shows up in AI answers, country by country – a world map shaded by visibility, share of voice or sentiment, with the regions ranked beside it |
 | Analytics | `analytics` | Pro | Revenue dashboard: key figures, revenue by channel, breakdown, top products and weekly trends |
 | App Shell Flat | `app-shell-flat` | Pro | The App Shell laid flat – gray sidebar, an edge-to-edge page and the work area beside it, split by single hairlines |
+| App Shell Floating | `app-shell-floating` | Pro | The App Shell with the sidebar as its own layer – a white card floating on the gray page, the page lying flat beside it, and the work area mirrored |
 | App Shell Inset | `app-shell` | Pro | Collapsible sidebar with workspace, menu, projects and account, and a resizable work area on the right – tools, browser and suggested sources – the frame every screen sits in |
+| App Shell Island | `app-shell-island` | Pro | The App Shell with the sidebar as its own layer – a rounded gray panel set into the white page, the page lying flat beside it, and the work area mirrored |
 | CRM | `crm` | Pro | Company list with pipelines, open views as tabs and an editable data table |
 | Evals | `evals` | Pro | Prompt evaluation dashboard: pass rate by version, reviewable prompt changes and test cases you can re-run |
 | Folders / Detail | `folder` | Pro | Inside one folder: breadcrumbs, file cards with previews, and an empty state |
