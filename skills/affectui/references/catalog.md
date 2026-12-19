@@ -325,6 +325,16 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | --- | --- | --- | --- |
 | Agent Gallery | `agent-gallery` | Pro | Slim gradient panels with one open product screen in the middle – pick a panel and it glides open |
 
+### Sidebars
+
+| Item | Slug | | What it is |
+| --- | --- | --- | --- |
+| Agent Ops Sidebar | `agent-ops-sidebar` | Pro | The side menu of an app that runs AI agents – pinned agents as cards with the apps they use and a switch to pause them, and a bar per hour for the last 24 hours |
+| Automation Sidebar | `automation-sidebar` | Pro | The side menu of a workflow automation app – each workflow with the apps it connects and a strip of its last runs, what runs right now, and the task runs left |
+| Platform Sidebar | `platform-sidebar` | Pro | The flat side menu of an AI platform – the app or its assistant on top, environments as gradient squares with how their last deploy stands, and the month's GPU hours as a ring |
+| Research Sidebar | `research-sidebar` | Pro | The side menu of a research app – an open notebook with its pages in a tree, recent research, and the model with its sources at the foot – that folds into a rail of icons |
+| Support Sidebar | `support-sidebar` | Pro | The side menu of a support inbox shared with an AI agent – queues, views that fold open as a tree, channels as brand tiles, who's online, and replies against their SLA |
+
 ### Agents
 
 | Item | Slug | | What it is |
