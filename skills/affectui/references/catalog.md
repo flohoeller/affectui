@@ -403,6 +403,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Model Menu | `model-menu` | Pro | A model picker – DeepSeek, GPT, Claude, Gemini and more with their marks, a pink band gliding to the picked one, its right edge and foot fading into the page |
 | Progress Pill | `progress-pill` | Pro | An agent building a report as a slim pill – its pixel mark, the title and how far it is, the step it's on as a subtitle, a thin bar with a shimmer, a soft color glow beneath |
 | Project Flow | `project-flow` | Pro | Animated scene of a client task branching into subtasks, notes and assigned roles |
+| Screen Reveal | `screen-reveal` | Pro | An app screen that plays itself in like a product film – in close on the logo, its menu and cards arriving on cue, then a pull back to the whole screen |
 | Voice Capture | `voice-capture` | Pro | A dictation panel while someone speaks – the voice in a quiet well as thin bars rising and falling with the loudness, the time ticking, a soft color glow beneath it |
 | Voice Orb | `voice-orb` | Pro | The face of a voice assistant – a sphere of dots that breathes, catches sound, collapses into a spinning ring while thinking and ripples when it speaks |
 
