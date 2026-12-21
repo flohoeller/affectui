@@ -61,7 +61,7 @@ export function PricingTask({ runtimeInSeconds }: { runtimeInSeconds: number }) 
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| title | `string` |  | The task – one line in the folded card, the head of the open one |
+| title | `string` |  | The task – the first line of the card, the same folded and open |
 | icon | `ReactNode` |  | The task's glyph – a filled hexagon by default |
 | color | `string` |  | The glyph's color, on a soft square of the same color – blue by default |
 | subtasks | `TaskSubtask[]` |  | { id, label, done?, agent?, working?, progress?, activity?, retry?, retries? } – one dot on the line each; the bar and its % come from them |
@@ -75,7 +75,7 @@ export function PricingTask({ runtimeInSeconds }: { runtimeInSeconds: number }) 
 | priority | `"urgent" \| "high" \| "medium" \| "low"` |  | "medium" by default – signal bars in its color and its name |
 | runtime | `number` |  | How long the agents have worked on it, in seconds – 36 min 47 s, in the folded card and as the Runtime row |
 | status | `"todo" \| "in-progress" \| "in-review" \| "done"` |  | "todo" by default – shown in the folded card when there is no runtime |
-| menu | `{ id, label, danger?, onSelect? }[]` |  | What the ⋯ button offers – without it there is no ⋯ button |
+| menu | `{ id, label, danger?, onSelect? }[]` |  | What the ⋯ button offers – it sits in the top corner, folded and open; without it there is no ⋯ button |
 | open / defaultOpen | `boolean` |  | Shown open – controlled or uncontrolled |
 | onOpenChange | `(open) => void` |  | The card was opened or folded – by a click, the title or Escape |
 | className | `string` |  | An extra class on the root |
@@ -91,7 +91,7 @@ export function PricingTask({ runtimeInSeconds }: { runtimeInSeconds: number }) 
 
 ### Motion
 
-- Unfolding is one shared morph: the glyph, the title, the bar and its %, the priority's signal bars, the clock and every agent's logo fly from their place in the folded card to their place in the open one – the bar stays top right, the logos drop into their chips – while a copy of the old piece flies along and fades out
+- Unfolding is one shared morph: the first line – glyph, title, bar, % and ⋯ – stays exactly where it is, while the priority's signal bars, the clock and every agent's logo fly down to their place in the open card and a copy of the old piece flies along and fades out
 - What only the open card has – the subtasks, the row labels, the agents' names – blurs in; the card's height follows the same curve
 - Folding runs the same morph backwards; a click in the middle of it starts from where things are
 - The line draws itself down as the card opens; a finished subtask pops its dot and the bar slides on, red through yellow to green
