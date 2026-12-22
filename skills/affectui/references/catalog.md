@@ -42,6 +42,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Sequence | `agent-sequence` | Pro | One agent run as a sequence diagram – a lifeline for you, every agent and every tool, with calls solid, replies dashed and parallel or retried messages in frames |
 | Agent State Machine | `agent-state-machine` | Pro | One agent as a state diagram – every state a card, every transition a line with a count of how often the run took it, retries as loops and the current state glowing |
 | Agent Steering | `agent-steering` | Pro | Steer an agent while it works – queue a note for the next step and watch it glide into the plan when the agent picks it up, or interrupt right away |
+| Agent Swimlane Card | `agent-swimlane-card` | Pro | A task several agents pass between them as a two-line card that unfolds into live swimlanes, with every handoff drawn from lane to lane and back to the orchestrator |
 | Agent Task Card | `agent-task-card` | Pro | A task your agents work on as a two-line card that unfolds into live subtasks on a branching line, showing what each agent is doing and every retry |
 | Agent Task Queue | `agent-task-queue` | Pro | The jobs waiting for one agent as a stack of cards – what it is on, what comes next and how long each takes, opening into a list you can reorder |
 | Agent Time Split | `agent-time-split` | Pro | Where an agent's time went – working, tool calls, waiting on you and idle – as a strip of thin ticks under the total, with every part's time and share below |
