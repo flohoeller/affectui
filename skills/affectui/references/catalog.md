@@ -83,6 +83,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Flow Builder | `flow-builder` | Pro | An automation drawn as a top-down flow you build in place – a + on every line adds a step, If / else forks into named paths, and a test run sends a light down the line |
 | Guardrail Funnel | `guardrail-funnel` | Pro | The guardrails an agent's traffic passes through, as a funnel – input check, PII redaction, tool allowlist, output check – with how many each stage stopped and what it caught |
 | Handoff Relay | `handoff-relay` | Pro | One task passed from agent to agent like a baton, played back live – every agent a tile with its pixel mark that fills in as the baton travels, and a log of the run |
+| Handoff Request | `handoff-request` | Pro | A conversation your agents handed to a person – who is waiting and for how long, the agents that tried, and one button to take it over and hand it back |
 | Handoff Swimlanes | `handoff-swimlanes` | Pro | Who does what in an agent run, and where work changes hands – a lane per person, agent and tool, handoffs as arrows, approvals as diamonds you can approve in place |
 | Inline Diff | `inline-diff` | Pro | AI edits to prose shown inline – struck and added words you accept or reject one by one, with keys, a popover and undo |
 | Judge Bracket | `judge-bracket` | Pro | How an LLM judge picks the best of several attempts, as a tournament – two answers at a time, the preferred one moves on, and every match opens both side by side with why |
