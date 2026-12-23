@@ -94,6 +94,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Memory Panel | `memory-panel` | Pro | What the assistant remembers about you, grouped and editable – a master switch, category filters, and on every memory edit in place, pause or forget with Undo on the tray |
 | Model Cascade | `model-cascade` | Pro | A fast model answers first, a large model takes what it isn't sure of and a person the rest – every request a square in the row where it stopped, with the cost saved |
 | Model Router | `model-router` | Pro | How a gateway splits its traffic across AI models – streaks of light into each model's line, as wide as its share; pick Cost, Balanced or Quality and the split and price change |
+| Multi-Agent Run | `multi-agent-run` | Pro | Several lead agents working on one goal at once, each with its own subagents on a line below it, in a list of fixed height that follows the newest work |
 | Parallel Attempts | `parallel-attempts` | Pro | An agent tries the same task several ways at once and the best one wins – every attempt races as a row with its model and live bar, gets a score, and the best is picked |
 | Permission Request | `permission-request` | Pro | An agent asks for one specific right – who, why and exactly what will happen – and you allow it once, for an hour or always; then it folds into one line with Revoke |
 | Petri Net | `petri-net` | Pro | Agents working in parallel and waiting on each other, as a Petri net – tokens in places, steps that fire only when every input is ready, a person's step waiting for approval |
