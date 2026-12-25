@@ -24,6 +24,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Group | `agent-group` | Pro | A lead agent and its subagents as a small pill of logos that unfolds into the group – what each one was handed, who is at work and the last message between them |
 | Agent Handoff | `agent-handoff` | Pro | A task passed from agent to agent like a relay – at every handoff what went along to the next one, and what got lost on the way |
 | Agent Inbox | `agent-inbox` | Pro | All your background agent tasks in one calm list – live status tags, filter tabs, and rows that unfold to the last steps with Approve, Reject, Retry or Open |
+| Agent Incident Card | `agent-incident-card` | Pro | An agent that started failing as a two-line card whose small error line grows into a chart – with what changed right before, the failed runs and a button to roll it back |
 | Agent Island | `agent-island` | Pro | What an agent is doing right now as a small pill that changes shape with every step and opens into a panel with the last steps, Pause and Stop |
 | Agent Issue Stack | `agent-issue-stack` | Pro | Issues your agents found or are working on, one card at a time – kind, pull request, priority, users touched and the agent on it, as a stack or a cycling strip |
 | Agent Lanes | `agent-lanes` | Pro | Where every agent is right now – a live timeline with a lane per agent, tasks growing into “now”, hand-offs drawn between agents and approvals right on the block |
