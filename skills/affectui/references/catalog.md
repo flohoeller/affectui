@@ -33,6 +33,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Mailroom | `agent-mailroom` | Pro | Incoming mail, chats and tickets sort themselves – a dispatcher agent reads each one and sends it down a line to the team on your board that takes it, or to you when unsure |
 | Agent Metro Map | `agent-metro-map` | Pro | A multi-agent run drawn as a metro map – every agent a line, every step a station, lines meeting at an interchange where work is handed over, a train riding each one |
 | Agent Monitor | `agent-monitor` | Pro | One agent at work, as a card – its current step with a clock and the bill so far, the finished steps with each tool's logo, and the exact command when it needs your OK |
+| Agent Observability Stack | `agent-observability-stack` | Pro | What your agents are doing, one card at a time – handoffs, errors, subagents, context, health and spend, each strip opening into its own small live view |
 | Agent Org Chart | `agent-org-chart` | Pro | An org chart of people and AI agents – people own agents, reporting lines run between them, and an escalation travels up to the person who owns the agent |
 | Agent Overlap Map | `agent-overlap-map` | Pro | Where the work of people's AI agents collides – every agent a chip, every open conflict a badge with a curve to each agent involved, ranked by how urgent it is |
 | Agent Plan | `agent-plan` | Pro | An agent's step-by-step plan to review before it runs – rename, drag to reorder, remove or add steps, then watch each one run with live timers and retry from a failed step |
