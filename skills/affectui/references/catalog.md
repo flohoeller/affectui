@@ -23,6 +23,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Graph | `agent-graph` | Pro | Agents and the tools they call as a living network – a pulse along the link for every call and its answer, and agents that turn amber when they need you |
 | Agent Group | `agent-group` | Pro | A lead agent and its subagents as a small pill of logos that unfolds into the group – what each one was handed, who is at work and the last message between them |
 | Agent Handoff | `agent-handoff` | Pro | A task passed from agent to agent like a relay – at every handoff what went along to the next one, and what got lost on the way |
+| Agent Health Card | `agent-health-card` | Pro | How reliably your agents run, as a two-line card with one strip of bars that splits into a strip per agent – with success rate, response time and what went wrong when |
 | Agent Inbox | `agent-inbox` | Pro | All your background agent tasks in one calm list – live status tags, filter tabs, and rows that unfold to the last steps with Approve, Reject, Retry or Open |
 | Agent Incident Card | `agent-incident-card` | Pro | An agent that started failing as a two-line card whose small error line grows into a chart – with what changed right before, the failed runs and a button to roll it back |
 | Agent Island | `agent-island` | Pro | What an agent is doing right now as a small pill that changes shape with every step and opens into a panel with the last steps, Pause and Stop |
