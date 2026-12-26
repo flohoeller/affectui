@@ -287,10 +287,14 @@ export function DatePicker({
   const visible = rows.flat();
   // The day that Tab lands on: the focused one, or the first in the month when it scrolled out of view
   const tabDay = visible.some((d) => same(d, focus)) ? focus : (visible.find((d) => sameMonth(d, month) && !blocked(d)) ?? visible.find((d) => sameMonth(d, month))!);
-  const heads = rows[0].map((d) => {
-    const short = fmt.wdShort.format(d).replace(/\.$/, "");
-    // Latin scripts: two letters (Mo, Tu); others their short name, or the narrow one when that is long
-    const text = /^\p{Script=Latin}/u.test(short) ? short.slice(0, 2) : short.length > 3 ? fmt.wdNarrow.format(d) : short;
+  const shorts = rows[0].map((d) => fmt.wdShort.format(d).replace(/\.$/, ""));
+  // Two letters where they tell all seven days apart (Mo, Tu), else three (pt: seg, sex), else the narrow name (vi: T2)
+  const letters = [2, 3].find((n) => new Set(shorts.map((s) => s.slice(0, n))).size === 7);
+  const heads = rows[0].map((d, i) => {
+    const short = shorts[i];
+    // Latin scripts are cut to those letters; others show their short name, or the narrow one when that is long
+    const latin = /^\p{Script=Latin}/u.test(short);
+    const text = latin && letters ? short.slice(0, letters) : latin || short.length > 3 ? fmt.wdNarrow.format(d) : short;
     return { key: d.getDay(), text, long: fmt.wdLong.format(d) };
   });
 
