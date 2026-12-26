@@ -95,6 +95,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Mail Compose | `mail-compose` | Pro | An email an agent writes for you while you watch – {variables} as softly tinted pills, links with their logo and recipients picked from your contacts, ready to edit and send |
 | Memory Graph | `memory-graph` | Pro | An agent in the middle with what it remembers and the tools it can reach in a ring around it – every memory a card with its source, a light running to each tool it uses |
 | Memory Panel | `memory-panel` | Pro | What the assistant remembers about you, grouped and editable – a master switch, category filters, and on every memory edit in place, pause or forget with Undo on the tray |
+| Merge Queue | `merge-queue` | Pro | Branches waiting to land on main, merged one after the other – a live graph of every branch with its commits, drawn back into main as it merges |
 | Model Cascade | `model-cascade` | Pro | A fast model answers first, a large model takes what it isn't sure of and a person the rest – every request a square in the row where it stopped, with the cost saved |
 | Model Router | `model-router` | Pro | How a gateway splits its traffic across AI models – streaks of light into each model's line, as wide as its share; pick Cost, Balanced or Quality and the split and price change |
 | Multi-Agent Run | `multi-agent-run` | Pro | Several lead agents working on one goal at once, each with its own subagents on a line below it, in a list of fixed height that follows the newest work |
