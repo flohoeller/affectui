@@ -47,6 +47,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Steering | `agent-steering` | Pro | Steer an agent while it works – queue a note for the next step and watch it glide into the plan when the agent picks it up, or interrupt right away |
 | Agent Swimlane Card | `agent-swimlane-card` | Pro | A task several agents pass between them as a two-line card that unfolds into live swimlanes, with every handoff drawn from lane to lane and back to the orchestrator |
 | Agent Task Card | `agent-task-card` | Pro | A task your agents work on as a two-line card that unfolds into live subtasks on a branching line, showing what each agent is doing and every retry |
+| Agent Task Log | `agent-task-log` | Pro | One board column of agent tasks, each card with the latest line of its log – fold the column and every agent's mark gathers in its head |
 | Agent Task Queue | `agent-task-queue` | Pro | The jobs waiting for one agent as a stack of cards – what it is on, what comes next and how long each takes, opening into a list you can reorder |
 | Agent Time Split | `agent-time-split` | Pro | Where an agent's time went – working, tool calls, waiting on you and idle – as a strip of thin ticks under the total, with every part's time and share below |
 | Agent Timing | `agent-timing` | Pro | An agent run as a timing diagram – a signal line per agent that steps up when it thinks or calls a tool, with hand-offs drawn straight between rows |
