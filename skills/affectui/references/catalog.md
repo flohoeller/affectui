@@ -266,6 +266,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Accounts / Database | `accounts-database` | Pro | The companies a research agent tracks, as an airy table – each with its mark, the signal the agent found, how its team grew and how well it fits you |
 | Agent / Activity | `agent-activity` | Pro | What your agent did – every step as a sentence with its app's logo, who let it, grouped by day, and Undo while it can still be taken back |
 | Agent / Agents | `agents` | Pro | Your team of agents in one place – calm cards with each agent's pixel mark, role and status; one opens on the right with its runs, and New agent draws the mark as you type |
+| Agent / Coordination | `agent-coordination` | Pro | A multi-agent kanban board with a column for every agent – tasks glide from one to the next, wait for each other, and stop where they need your OK |
 | Agent / Decisions | `decisions` | Pro | A full-page inbox for what your agents need decided – each item opens at full size, an email, a code change, screenshots or a contract, with the answer always in one place |
 | Agent / Executions | `agent-executions` | Pro | Every run of a team of agents as one waterfall on a shared timeline, with a side panel to approve, retry or follow each run |
 | Agent / Guardrails | `agent-guardrails` | Pro | The rules a team of agents has to keep, with every catch landing live in a one-minute lane and the ones that need you approved right from the side panel |
