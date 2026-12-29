@@ -571,7 +571,8 @@ img.ui-ct__avatar { box-shadow: 0 0 0 1px var(--ui-ct-avatar-ring); }
   --ui-ct-hover: var(--aui-subtle, rgba(255, 255, 255, 0.06));
   --ui-ct-row-hover: var(--aui-subtle, rgba(255, 255, 255, 0.06));
   --ui-ct-initials: color-mix(in srgb, var(--aui-blue, #4fb0fe) 16%, transparent);
-  --ui-ct-dot: rgba(255, 255, 255, 0.14);
+  /* Solid, not see-through: where the tree lines meet they stay one even tone */
+  --ui-ct-dot: #424244;
   --ui-ct-subtle: var(--aui-placeholder, #6b6b70);
   --ui-ct-avatar-ring: rgba(255, 255, 255, 0.08);
 }

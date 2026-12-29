@@ -330,7 +330,8 @@ const css = /* css */ `
   --ui-ctc-faint: var(--aui-placeholder, rgba(0, 0, 0, 0.27));
   --ui-ctc-icon: var(--aui-muted, rgba(0, 0, 0, 0.447));
   --ui-ctc-line: var(--aui-border, rgba(0, 0, 0, 0.06));
-  --ui-ctc-tree: rgba(0, 0, 0, 0.1);
+  /* Solid, not see-through: where the lines meet they stay one even tone */
+  --ui-ctc-tree: #e6e6e6;
   --ui-ctc-fill: rgba(0, 0, 0, 0.06);
   --ui-ctc-wash: var(--aui-subtle, rgba(0, 0, 0, 0.03));
   --ui-ctc-solid: var(--aui-primary, rgba(0, 0, 0, 0.88));
@@ -623,7 +624,7 @@ img.ui-ctc__avatar { box-shadow: 0 0 0 0.5px var(--ui-ctc-avatar-ring); }
   --ui-ctc-faint: var(--aui-placeholder, rgba(255, 255, 255, 0.3));
   --ui-ctc-icon: var(--aui-muted, rgba(255, 255, 255, 0.5));
   --ui-ctc-line: var(--aui-border, rgba(255, 255, 255, 0.08));
-  --ui-ctc-tree: rgba(255, 255, 255, 0.14);
+  --ui-ctc-tree: #3c3c3e;
   --ui-ctc-fill: rgba(255, 255, 255, 0.08);
   --ui-ctc-wash: var(--aui-subtle, rgba(255, 255, 255, 0.04));
   --ui-ctc-solid: var(--aui-primary, rgba(255, 255, 255, 0.92));
