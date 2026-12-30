@@ -145,6 +145,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Comments Panel | `comments-panel` | Pro | Comment feed with filters, runnable /edit commands, resolve and a composer |
 | Message Actions | `message-actions` | Free | The quiet bar under an AI message – copy turns into a check, regenerate spins and unfolds a version switcher, thumbs pop and ask why, read aloud becomes a tiny equalizer |
 | Model Picker | `model-picker` | Pro | The model menu of an AI chat – point at a model and its speed, quality and cost bars fill, switch on extended thinking and its effort unfolds, with first-token time and price |
+| Quick Chat | `quick-chat` | Pro | A single chat field that opens into a small card when you send – with a message whose words you can still swap, the agent's answer and its files in a folder |
 | Thinking Loader | `thinking-loader` | Free | A small working pill for AI replies – an eight-ray spinner and a shimmering label that rolls through phases and settles on a check |
 | Thinking State | `thinking-state` | Pro | AI working panel with a live timer, searched sources and thinking steps that appear one by one |
 | Writing Assistant | `writing-assistant` | Pro | AI chat card with a soft gradient glow, suggestions, streaming replies and live voice dictation |
