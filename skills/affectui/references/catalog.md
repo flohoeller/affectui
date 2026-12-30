@@ -53,6 +53,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Agent Timing | `agent-timing` | Pro | An agent run as a timing diagram – a signal line per agent that steps up when it thinks or calls a tool, with hand-offs drawn straight between rows |
 | Agent Trail | `agent-trail` | Pro | The steps an agent works through, as one quiet trail – done steps with their time, the current one branching into live sub-steps, approvals waiting with a dashed ring |
 | Agent Tree | `agent-tree` | Pro | Who started whom – an orchestrator and its sub-agents as a live tree, with status, cost and time on every card, costs rolling up each branch, and branches that fold to one line |
+| Agent Vitals | `agent-vitals` | Pro | Small health cards for your agents: a score on a colored scale or dial, and key numbers as rings, gauges or bars that show how much of each limit is used |
 | Agent Workbench | `agent-workbench` | Pro | One agent at work: the person who asked, the agent with a work area, the files it was given and its tools as cards, joined by soft connectors with a light on the one in use |
 | Approval Card | `approval-card` | Pro | An agent asks before it acts – risk badge, preview, Approve and Deny with shortcuts, a pausing countdown, and a smooth morph into a resolved row |
 | Approval Gates | `approval-gates` | Pro | The approval requests of an agent run as a stack of cards – the one to decide now on top with the diff or arguments, approve, reject or change it, then the next rises |
