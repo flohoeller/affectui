@@ -443,6 +443,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Outreach Branches | `outreach-branches` | Pro | Lines branching out to Gmail, Slack and Notion with colored pulses flowing down |
 | Side Folder | `side-folder` | Free | Glassy blue folder on its side, documents sliding out to the right as the pocket swings open on hover |
 | Tab Overload | `tab-overload` | Free | Overlapping browser windows where the highlight follows the hovered tab |
+| Team Grid | `team-grid` | Pro | Six agents in glass-edged tiles around your logo, each with its own pixel mark, with hatched empty seats fading out and two named cursors |
 | Team Invite | `team-invite` | Free | Connected teammates – a cursor drags a new one into the empty slot, the line turns solid and they go online |
 
 ### Maps
