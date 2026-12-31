@@ -236,6 +236,7 @@ Components install as `<slug>` (classic style) or `<slug>-clean` (clean style) w
 | Project Card | `project-card` | Pro | A two-line project summary that quietly unfolds on hover – a progress ring with one segment per subtask, a people filter and a status picker, all linked by hover |
 | Smart Recommendation | `smart-recommendation` | Free | Suggestion card with a confidence signal, alternatives to switch to and accept with undo |
 | Tips Panel | `tips-panel` | Free | Grid of short tips with one action each – taken tips turn into a done state |
+| Wallet | `wallet` | Pro | A wallet with a colored card for each account – pick a card and the pocket shows its balance instead of the total, with adding and moving money below |
 
 ### Text
 
